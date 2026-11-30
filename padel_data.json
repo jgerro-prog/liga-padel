@@ -1,0 +1,592 @@
+{
+    "jugadores": [
+        {
+            "id": "j1",
+            "nombre": "Jorge",
+            "lado": "Indiferente",
+            "elo": 998.2,
+            "puntos": 49.0,
+            "semanas_jugadas": 2,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "j2",
+            "nombre": "Gabriel",
+            "lado": "Drive",
+            "elo": 1006.7,
+            "puntos": 91.0,
+            "semanas_jugadas": 2,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "j3",
+            "nombre": "Osvaldo",
+            "lado": "Indiferente",
+            "elo": 1010.2,
+            "puntos": 76.5,
+            "semanas_jugadas": 2,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "j4",
+            "nombre": "Pancho",
+            "lado": "Indiferente",
+            "elo": 978.0,
+            "puntos": 7.0,
+            "semanas_jugadas": 1,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "j5",
+            "nombre": "Max",
+            "lado": "Drive",
+            "elo": 990.0,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "j6",
+            "nombre": "Pablo Pancho",
+            "lado": "Indiferente",
+            "elo": 978.0,
+            "puntos": 7.0,
+            "semanas_jugadas": 1,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "j7",
+            "nombre": "Pablo V",
+            "lado": "Indiferente",
+            "elo": 1031.8,
+            "puntos": 81.0,
+            "semanas_jugadas": 2,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "jug_8_538",
+            "nombre": "Felipe",
+            "lado": "Indiferente",
+            "elo": 974.9,
+            "puntos": 28.5,
+            "semanas_jugadas": 2,
+            "semana_ingreso": 1,
+            "calibracion": 0
+        },
+        {
+            "id": "jug_9_647",
+            "nombre": "Nico",
+            "lado": "Indiferente",
+            "elo": 1024.1,
+            "puntos": 35.5,
+            "semanas_jugadas": 1,
+            "semana_ingreso": 2,
+            "calibracion": 0
+        },
+        {
+            "id": "jug_10_979",
+            "nombre": "Jaime",
+            "lado": "Indiferente",
+            "elo": 1000.0,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 3,
+            "calibracion": 0
+        },
+        {
+            "id": "jug_11_158",
+            "nombre": "Manuel",
+            "lado": "Indiferente",
+            "elo": 900.0,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 3,
+            "calibracion": 0
+        }
+    ],
+    "temporada": 2,
+    "semana_actual": 3,
+    "castigo_inactividad_elo": 5.0,
+    "quimica": {
+        "Gabriel|Pablo V": 4.1,
+        "Jorge|Osvaldo": 3.9,
+        "Felipe|Gabriel": -7.8,
+        "Pablo Pancho|Pancho": -4.0,
+        "Nico|Osvaldo": 3.8
+    },
+    "partidos_semana": [],
+    "cartelera_sugerida": [
+        {
+            "dia": "Martes",
+            "dias_alternativos": [
+                "Martes"
+            ],
+            "variantes_por_dia": {
+                "Martes": [
+                    "Pancho",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Gabriel"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [
+                    "Jorge",
+                    "Osvaldo"
+                ],
+                "Martes": [
+                    "Pancho",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Miércoles": [
+                    "Felipe",
+                    "Jorge",
+                    "Pablo V",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Osvaldo"
+            ],
+            "nota_empate": "",
+            "cancha": 1,
+            "titulo_cancha": "Cancha 1",
+            "jugadores": [
+                "Pancho",
+                "Pablo Pancho",
+                "Pablo V",
+                "Gabriel"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Pancho",
+                        "Pablo V"
+                    ],
+                    "pareja_2": [
+                        "Pablo Pancho",
+                        "Gabriel"
+                    ],
+                    "prob_1": 51.8,
+                    "prob_2": 48.2,
+                    "desequilibrio": 0.018053050724629482
+                },
+                {
+                    "pareja_1": [
+                        "Pancho",
+                        "Gabriel"
+                    ],
+                    "pareja_2": [
+                        "Pablo Pancho",
+                        "Pablo V"
+                    ],
+                    "prob_1": 48.2,
+                    "prob_2": 51.8,
+                    "desequilibrio": 0.018053050724629538
+                },
+                {
+                    "pareja_1": [
+                        "Pancho",
+                        "Pablo Pancho"
+                    ],
+                    "pareja_2": [
+                        "Pablo V",
+                        "Gabriel"
+                    ],
+                    "prob_1": 42.9,
+                    "prob_2": 57.1,
+                    "desequilibrio": 0.07054655698166845
+                }
+            ],
+            "opcion_elegida": 0
+        },
+        {
+            "dia": "Miércoles",
+            "dias_alternativos": [
+                "Miércoles"
+            ],
+            "variantes_por_dia": {
+                "Miércoles": [
+                    "Felipe",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [
+                    "Jorge",
+                    "Osvaldo"
+                ],
+                "Martes": [
+                    "Pancho",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Miércoles": [
+                    "Felipe",
+                    "Jorge",
+                    "Pablo V",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Pablo V"
+            ],
+            "nota_empate": "",
+            "cancha": 1,
+            "titulo_cancha": "Cancha 1",
+            "jugadores": [
+                "Felipe",
+                "Jorge",
+                "Osvaldo",
+                "Gabriel"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Felipe",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Jorge",
+                        "Gabriel"
+                    ],
+                    "prob_1": 48.6,
+                    "prob_2": 51.4,
+                    "desequilibrio": 0.014243390564406044
+                },
+                {
+                    "pareja_1": [
+                        "Felipe",
+                        "Jorge"
+                    ],
+                    "pareja_2": [
+                        "Osvaldo",
+                        "Gabriel"
+                    ],
+                    "prob_1": 46.9,
+                    "prob_2": 53.1,
+                    "desequilibrio": 0.03147495913807813
+                },
+                {
+                    "pareja_1": [
+                        "Felipe",
+                        "Gabriel"
+                    ],
+                    "pareja_2": [
+                        "Jorge",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 46.4,
+                    "prob_2": 53.6,
+                    "desequilibrio": 0.03605909299241933
+                }
+            ],
+            "opcion_elegida": 0
+        },
+        {
+            "dia": "Jueves",
+            "dias_alternativos": [
+                "Jueves"
+            ],
+            "variantes_por_dia": {
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Osvaldo"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [
+                    "Jorge",
+                    "Osvaldo"
+                ],
+                "Martes": [
+                    "Pancho",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Miércoles": [
+                    "Felipe",
+                    "Jorge",
+                    "Pablo V",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Gabriel",
+                    "Osvaldo"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Gabriel"
+            ],
+            "nota_empate": "",
+            "cancha": 1,
+            "titulo_cancha": "Cancha 1",
+            "jugadores": [
+                "Jaime",
+                "Manuel",
+                "Nico",
+                "Osvaldo"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Manuel",
+                        "Nico"
+                    ],
+                    "prob_1": 56.2,
+                    "prob_2": 43.8,
+                    "desequilibrio": 0.06163880247598452
+                },
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Nico"
+                    ],
+                    "pareja_2": [
+                        "Manuel",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 58.1,
+                    "prob_2": 41.9,
+                    "desequilibrio": 0.08123142343682199
+                },
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Manuel"
+                    ],
+                    "pareja_2": [
+                        "Nico",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 39.9,
+                    "prob_2": 60.1,
+                    "desequilibrio": 0.10070921130901844
+                }
+            ],
+            "opcion_elegida": 0
+        }
+    ],
+    "historial_partidos": [
+        {
+            "temporada": 1,
+            "semana": 1,
+            "pareja_1": [
+                "Pablo V",
+                "Gabriel"
+            ],
+            "pareja_2": [
+                "Jorge",
+                "Osvaldo"
+            ],
+            "marcador": "4-6 / 3-6 / 7-6",
+            "estado": "Victoria Pareja 2",
+            "pts_1": 13.0,
+            "pts_2": 37.0
+        },
+        {
+            "temporada": 2,
+            "semana": 1,
+            "pareja_1": [
+                "Jorge",
+                "Osvaldo"
+            ],
+            "pareja_2": [
+                "Felipe",
+                "Gabriel"
+            ],
+            "marcador": "6-1 / 6-3 / 0-6",
+            "estado": "Victoria Pareja 1",
+            "pts_1": 36.0,
+            "pts_2": 14.0
+        },
+        {
+            "temporada": 2,
+            "semana": 1,
+            "pareja_1": [
+                "Pancho",
+                "Pablo Pancho"
+            ],
+            "pareja_2": [
+                "Pablo V",
+                "Gabriel"
+            ],
+            "marcador": "5-7 / 3-6 / 3-6",
+            "estado": "Victoria Pareja 2",
+            "pts_1": 7.0,
+            "pts_2": 44.0
+        },
+        {
+            "temporada": 2,
+            "semana": 2,
+            "pareja_1": [
+                "Jorge",
+                "Osvaldo"
+            ],
+            "pareja_2": [
+                "Pablo V",
+                "Gabriel"
+            ],
+            "marcador": "1-6 / 6-3 / 4-6",
+            "estado": "Victoria Pareja 2",
+            "pts_1": 13.0,
+            "pts_2": 37.0
+        },
+        {
+            "temporada": 2,
+            "semana": 2,
+            "pareja_1": [
+                "Nico",
+                "Osvaldo"
+            ],
+            "pareja_2": [
+                "Felipe",
+                "Gabriel"
+            ],
+            "marcador": "7-6 / 6-4 / 3-5",
+            "estado": "Victoria Pareja 1",
+            "pts_1": 35.5,
+            "pts_2": 14.5
+        }
+    ],
+    "historial_temporadas": [
+        {
+            "temporada": 1,
+            "semanas_jugadas": 1,
+            "podio": [
+                {
+                    "nombre": "Jorge",
+                    "puntos": 37.0
+                },
+                {
+                    "nombre": "Osvaldo",
+                    "puntos": 37.0
+                },
+                {
+                    "nombre": "Gabriel",
+                    "puntos": 13.0
+                }
+            ],
+            "tabla_final": [
+                {
+                    "Jugador": "Jorge",
+                    "Puntos Finales": 37.0,
+                    "Puntos Temporada": 37.0,
+                    "Asistencia": "1/1 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1014.4,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Osvaldo",
+                    "Puntos Finales": 37.0,
+                    "Puntos Temporada": 37.0,
+                    "Asistencia": "1/1 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1014.4,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Gabriel",
+                    "Puntos Finales": 13.0,
+                    "Puntos Temporada": 13.0,
+                    "Asistencia": "1/1 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1035.6,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Pablo V",
+                    "Puntos Finales": 13.0,
+                    "Puntos Temporada": 13.0,
+                    "Asistencia": "1/1 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 935.6,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Felipe",
+                    "Puntos Finales": 11.0,
+                    "Puntos Temporada": 11.0,
+                    "Asistencia": "0/1 (0.0%)",
+                    "% Asistencia": "0.0%",
+                    "Elo al Cierre": 900.0,
+                    "Clasificación": "⚠️ Sin Asistencia Mínima"
+                },
+                {
+                    "Jugador": "Pablo Pancho",
+                    "Puntos Finales": 0.0,
+                    "Puntos Temporada": 0.0,
+                    "Asistencia": "0/1 (0.0%)",
+                    "% Asistencia": "0.0%",
+                    "Elo al Cierre": 955.0,
+                    "Clasificación": "⚠️ Sin Asistencia Mínima"
+                },
+                {
+                    "Jugador": "Pancho",
+                    "Puntos Finales": 0.0,
+                    "Puntos Temporada": 0.0,
+                    "Asistencia": "0/1 (0.0%)",
+                    "% Asistencia": "0.0%",
+                    "Elo al Cierre": 945.0,
+                    "Clasificación": "⚠️ Sin Asistencia Mínima"
+                },
+                {
+                    "Jugador": "Max",
+                    "Puntos Finales": 0.0,
+                    "Puntos Temporada": 0.0,
+                    "Asistencia": "0/1 (0.0%)",
+                    "% Asistencia": "0.0%",
+                    "Elo al Cierre": 945.0,
+                    "Clasificación": "⚠️ Sin Asistencia Mínima"
+                }
+            ],
+            "mensaje_whatsapp": "🏆🎉 *GRAN FINAL — TEMPORADA 1 LIGA DE PÁDEL* 🎉🏆\n📅 _1 semanas disputadas | 1 partidos jugados_\n\n*👑 PODIO OFICIAL DE LA TEMPORADA:*\n🥇 *CAMPEÓN:* *Jorge* — 37.0 pts (100.0% asist.)\n🥈 *SUBCAMPEÓN:* *Osvaldo* — 37.0 pts (100.0% asist.)\n🥉 *3° LUGAR:* *Gabriel* — 13.0 pts (100.0% asist.)\n\n*📊 TABLA OFICIAL COMPLETA (Asistencia ≥ 50%):*\n4. Pablo V — 13.0 pts (100.0% asist.)\n\n🤝 *DUPLA DE ORO (Mejor Química):* Jorge y Osvaldo (+4.0 sinergia)\n\n*👻 FUERA DEL RANKING FINAL (Asistencia < 50%):*\n🔸 Felipe — 11.0 pts (0.0% asist.)\n🔸 Pablo Pancho — 0.0 pts (0.0% asist.)\n🔸 Pancho — 0.0 pts (0.0% asist.)\n🔸 Max — 0.0 pts (0.0% asist.)\n\n🔄 *¡Los puntos vuelven a 0 para la Temporada 2, pero el nivel oculto se mantiene!*\n🍻 _Ya saben quiénes se ponen con las cervezas..._ 🎾🔥"
+        }
+    ]
+}
