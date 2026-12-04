@@ -362,15 +362,21 @@ def analizar_cupos_dia(dia, elegidos_4, todos_disp_dia, disp_por_jug, mapa_jug):
 
 
 def optimizar_semana_global(tabla_disp, datos, dias_semana):
-    mapa_jug = {j["nombre"]: j for j in datos["jugadores"]}
+    mapa_jug = {str(j["nombre"]).strip(): j for j in datos.get("jugadores", [])}
     disp_por_jug = {}
     max_por_jug = {}
 
     for _, fila in tabla_disp.iterrows():
-        nom = fila["Jugador"]
-        dias_ok = [d for d in dias_semana if fila[d]]
+        nom = str(fila.get("Jugador", "")).strip()
+        if not nom:
+            continue
+        dias_ok = [d for d in dias_semana if bool(fila.get(d, False))]
         disp_por_jug[nom] = dias_ok
-        max_por_jug[nom] = int(fila["Máx Partidos"])
+        try:
+            max_p = int(fila.get("Máx Partidos", 1))
+        except Exception:
+            max_p = 1
+        max_por_jug[nom] = max(0, max_p)
 
     dias_con_gente = [d for d in dias_semana if any(d in disp_por_jug[j] for j in disp_por_jug)]
 
@@ -383,8 +389,16 @@ def optimizar_semana_global(tabla_disp, datos, dias_semana):
         plan_actual = []
 
         for dia in orden_dias:
-            cand_0 = [j for j in disp_por_jug if dia in disp_por_jug[j] and partidos_asignados[j] == 0 and max_por_jug[j] >= 1]
-            cand_0.sort(key=lambda x: (len(disp_por_jug[x]), mapa_jug[x]["semanas_jugadas"]))
+            cand_0 = [
+                j for j in disp_por_jug
+                if dia in disp_por_jug[j] and partidos_asignados[j] == 0 and max_por_jug[j] >= 1
+            ]
+            cand_0.sort(
+                key=lambda x: (
+                    len(disp_por_jug.get(x, [])),
+                    int(mapa_jug.get(x, {}).get("semanas_jugadas", 0)),
+                )
+            )
 
             resto = len(cand_0) % 4
             cand_extra = []
@@ -394,7 +408,7 @@ def optimizar_semana_global(tabla_disp, datos, dias_semana):
                     j for j in disp_por_jug
                     if dia in disp_por_jug[j] and partidos_asignados[j] == 1 and max_por_jug[j] >= 2 and j not in cand_0
                 ]
-                posibles_salvavidas.sort(key=lambda x: mapa_jug[x]["semanas_jugadas"])
+                posibles_salvavidas.sort(key=lambda x: int(mapa_jug.get(x, {}).get("semanas_jugadas", 0)))
                 if len(posibles_salvavidas) >= faltan:
                     cand_extra = posibles_salvavidas[:faltan]
 
@@ -419,7 +433,12 @@ def optimizar_semana_global(tabla_disp, datos, dias_semana):
     todos_disp_por_dia = {}
     for d in dias_semana:
         disp_d = [j for j in disp_por_jug if d in disp_por_jug[j] and max_por_jug[j] >= 1]
-        disp_d.sort(key=lambda x: (len(disp_por_jug[x]), mapa_jug[x]["semanas_jugadas"]))
+        disp_d.sort(
+            key=lambda x: (
+                len(disp_por_jug.get(x, [])),
+                int(mapa_jug.get(x, {}).get("semanas_jugadas", 0)),
+            )
+        )
         todos_disp_por_dia[d] = disp_d
         if len(disp_d) >= 4:
             propuestas_por_dia[d] = disp_d[:4]
@@ -429,14 +448,22 @@ def optimizar_semana_global(tabla_disp, datos, dias_semana):
 
     for dia, convocados_dia, pool_dia in mejor_plan:
         num_canchas = len(convocados_dia) // 4
-        suplentes_dia, nota_empate_dia = analizar_cupos_dia(dia, convocados_dia, todos_disp_por_dia.get(dia, []), disp_por_jug, mapa_jug)
+        suplentes_dia, nota_empate_dia = analizar_cupos_dia(
+            dia, convocados_dia, todos_disp_por_dia.get(dia, []), disp_por_jug, mapa_jug
+        )
 
         if num_canchas > 1:
-            convocados_dia.sort(key=lambda x: (mapa_jug[x]["puntos"], mapa_jug[x]["elo"]), reverse=True)
+            convocados_dia.sort(
+                key=lambda x: (
+                    float(mapa_jug.get(x, {}).get("puntos", 0.0)),
+                    float(mapa_jug.get(x, {}).get("elo", 1000.0)),
+                ),
+                reverse=True,
+            )
 
         for c in range(num_canchas):
             seleccionados_4 = convocados_dia[c*4 : (c+1)*4]
-            dias_mismos_4 = [d for d in dias_semana if all(d in disp_por_jug[jug] for jug in seleccionados_4)]
+            dias_mismos_4 = [d for d in dias_semana if all(d in disp_por_jug.get(jug, []) for jug in seleccionados_4)]
 
             mapa_variantes_dia = {d: seleccionados_4 for d in dias_mismos_4}
             if total_partidos_semana == 1:
