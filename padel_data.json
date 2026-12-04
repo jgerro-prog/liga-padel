@@ -133,30 +133,24 @@
                     "Pancho",
                     "Pablo Pancho",
                     "Pablo V",
-                    "Gabriel"
+                    "Osvaldo"
                 ]
             },
             "todos_disp_por_dia": {
-                "Lunes": [
-                    "Jorge",
-                    "Osvaldo"
-                ],
+                "Lunes": [],
                 "Martes": [
                     "Pancho",
                     "Pablo Pancho",
                     "Pablo V",
-                    "Gabriel",
                     "Osvaldo"
                 ],
                 "Miércoles": [
-                    "Felipe",
+                    "Jaime",
                     "Jorge",
-                    "Pablo V",
-                    "Gabriel",
-                    "Osvaldo"
+                    "Felipe",
+                    "Gabriel"
                 ],
                 "Jueves": [
-                    "Jaime",
                     "Manuel",
                     "Nico",
                     "Gabriel",
@@ -164,9 +158,7 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Osvaldo"
-            ],
+            "suplentes": [],
             "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
@@ -174,7 +166,7 @@
                 "Pancho",
                 "Pablo Pancho",
                 "Pablo V",
-                "Gabriel"
+                "Osvaldo"
             ],
             "opciones": [
                 {
@@ -184,24 +176,24 @@
                     ],
                     "pareja_2": [
                         "Pablo Pancho",
-                        "Gabriel"
+                        "Osvaldo"
                     ],
-                    "prob_1": 51.8,
-                    "prob_2": 48.2,
-                    "desequilibrio": 0.018053050724629482
+                    "prob_1": 51.6,
+                    "prob_2": 48.4,
+                    "desequilibrio": 0.015537445239500625
                 },
                 {
                     "pareja_1": [
                         "Pancho",
-                        "Gabriel"
+                        "Osvaldo"
                     ],
                     "pareja_2": [
                         "Pablo Pancho",
                         "Pablo V"
                     ],
-                    "prob_1": 48.2,
-                    "prob_2": 51.8,
-                    "desequilibrio": 0.018053050724629538
+                    "prob_1": 48.4,
+                    "prob_2": 51.6,
+                    "desequilibrio": 0.01553744523950068
                 },
                 {
                     "pareja_1": [
@@ -210,11 +202,11 @@
                     ],
                     "pareja_2": [
                         "Pablo V",
-                        "Gabriel"
+                        "Osvaldo"
                     ],
-                    "prob_1": 42.9,
-                    "prob_2": 57.1,
-                    "desequilibrio": 0.07054655698166845
+                    "prob_1": 43.3,
+                    "prob_2": 56.7,
+                    "desequilibrio": 0.06722884434295218
                 }
             ],
             "opcion_elegida": 0
@@ -226,33 +218,27 @@
             ],
             "variantes_por_dia": {
                 "Miércoles": [
-                    "Felipe",
+                    "Jaime",
                     "Jorge",
-                    "Osvaldo",
+                    "Felipe",
                     "Gabriel"
                 ]
             },
             "todos_disp_por_dia": {
-                "Lunes": [
-                    "Jorge",
-                    "Osvaldo"
-                ],
+                "Lunes": [],
                 "Martes": [
                     "Pancho",
                     "Pablo Pancho",
                     "Pablo V",
-                    "Gabriel",
                     "Osvaldo"
                 ],
                 "Miércoles": [
-                    "Felipe",
+                    "Jaime",
                     "Jorge",
-                    "Pablo V",
-                    "Gabriel",
-                    "Osvaldo"
+                    "Felipe",
+                    "Gabriel"
                 ],
                 "Jueves": [
-                    "Jaime",
                     "Manuel",
                     "Nico",
                     "Gabriel",
@@ -260,57 +246,55 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Pablo V"
-            ],
+            "suplentes": [],
             "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
-                "Felipe",
+                "Jaime",
                 "Jorge",
-                "Osvaldo",
+                "Felipe",
                 "Gabriel"
             ],
             "opciones": [
                 {
                     "pareja_1": [
-                        "Felipe",
-                        "Osvaldo"
+                        "Jaime",
+                        "Felipe"
                     ],
                     "pareja_2": [
                         "Jorge",
                         "Gabriel"
                     ],
-                    "prob_1": 48.6,
-                    "prob_2": 51.4,
-                    "desequilibrio": 0.014243390564406044
+                    "prob_1": 47.8,
+                    "prob_2": 52.2,
+                    "desequilibrio": 0.02157333305114545
                 },
                 {
                     "pareja_1": [
-                        "Felipe",
+                        "Jaime",
                         "Jorge"
                     ],
                     "pareja_2": [
-                        "Osvaldo",
+                        "Felipe",
                         "Gabriel"
                     ],
-                    "prob_1": 46.9,
-                    "prob_2": 53.1,
-                    "desequilibrio": 0.03147495913807813
+                    "prob_1": 52.3,
+                    "prob_2": 47.7,
+                    "desequilibrio": 0.023153192189006577
                 },
                 {
                     "pareja_1": [
-                        "Felipe",
+                        "Jaime",
                         "Gabriel"
                     ],
                     "pareja_2": [
                         "Jorge",
-                        "Osvaldo"
+                        "Felipe"
                     ],
-                    "prob_1": 46.4,
-                    "prob_2": 53.6,
-                    "desequilibrio": 0.03605909299241933
+                    "prob_1": 52.4,
+                    "prob_2": 47.6,
+                    "desequilibrio": 0.02415831792448664
                 }
             ],
             "opcion_elegida": 0
@@ -322,33 +306,27 @@
             ],
             "variantes_por_dia": {
                 "Jueves": [
-                    "Jaime",
                     "Manuel",
                     "Nico",
+                    "Gabriel",
                     "Osvaldo"
                 ]
             },
             "todos_disp_por_dia": {
-                "Lunes": [
-                    "Jorge",
-                    "Osvaldo"
-                ],
+                "Lunes": [],
                 "Martes": [
                     "Pancho",
                     "Pablo Pancho",
                     "Pablo V",
-                    "Gabriel",
                     "Osvaldo"
                 ],
                 "Miércoles": [
-                    "Felipe",
+                    "Jaime",
                     "Jorge",
-                    "Pablo V",
-                    "Gabriel",
-                    "Osvaldo"
+                    "Felipe",
+                    "Gabriel"
                 ],
                 "Jueves": [
-                    "Jaime",
                     "Manuel",
                     "Nico",
                     "Gabriel",
@@ -356,57 +334,55 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Gabriel"
-            ],
+            "suplentes": [],
             "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
-                "Jaime",
                 "Manuel",
                 "Nico",
+                "Gabriel",
                 "Osvaldo"
             ],
             "opciones": [
                 {
                     "pareja_1": [
-                        "Jaime",
-                        "Osvaldo"
-                    ],
-                    "pareja_2": [
                         "Manuel",
                         "Nico"
                     ],
-                    "prob_1": 56.2,
-                    "prob_2": 43.8,
-                    "desequilibrio": 0.06163880247598452
+                    "pareja_2": [
+                        "Gabriel",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 43.4,
+                    "prob_2": 56.6,
+                    "desequilibrio": 0.06638078940885894
                 },
                 {
                     "pareja_1": [
-                        "Jaime",
-                        "Nico"
-                    ],
-                    "pareja_2": [
                         "Manuel",
                         "Osvaldo"
                     ],
-                    "prob_1": 58.1,
-                    "prob_2": 41.9,
-                    "desequilibrio": 0.08123142343682199
+                    "pareja_2": [
+                        "Nico",
+                        "Gabriel"
+                    ],
+                    "prob_1": 41.4,
+                    "prob_2": 58.6,
+                    "desequilibrio": 0.0859177274353245
                 },
                 {
                     "pareja_1": [
-                        "Jaime",
-                        "Manuel"
+                        "Manuel",
+                        "Gabriel"
                     ],
                     "pareja_2": [
                         "Nico",
                         "Osvaldo"
                     ],
-                    "prob_1": 39.9,
-                    "prob_2": 60.1,
-                    "desequilibrio": 0.10070921130901844
+                    "prob_1": 40.4,
+                    "prob_2": 59.6,
+                    "desequilibrio": 0.09607490364506782
                 }
             ],
             "opcion_elegida": 0
@@ -588,5 +564,131 @@
             ],
             "mensaje_whatsapp": "🏆🎉 *GRAN FINAL — TEMPORADA 1 LIGA DE PÁDEL* 🎉🏆\n📅 _1 semanas disputadas | 1 partidos jugados_\n\n*👑 PODIO OFICIAL DE LA TEMPORADA:*\n🥇 *CAMPEÓN:* *Jorge* — 37.0 pts (100.0% asist.)\n🥈 *SUBCAMPEÓN:* *Osvaldo* — 37.0 pts (100.0% asist.)\n🥉 *3° LUGAR:* *Gabriel* — 13.0 pts (100.0% asist.)\n\n*📊 TABLA OFICIAL COMPLETA (Asistencia ≥ 50%):*\n4. Pablo V — 13.0 pts (100.0% asist.)\n\n🤝 *DUPLA DE ORO (Mejor Química):* Jorge y Osvaldo (+4.0 sinergia)\n\n*👻 FUERA DEL RANKING FINAL (Asistencia < 50%):*\n🔸 Felipe — 11.0 pts (0.0% asist.)\n🔸 Pablo Pancho — 0.0 pts (0.0% asist.)\n🔸 Pancho — 0.0 pts (0.0% asist.)\n🔸 Max — 0.0 pts (0.0% asist.)\n\n🔄 *¡Los puntos vuelven a 0 para la Temporada 2, pero el nivel oculto se mantiene!*\n🍻 _Ya saben quiénes se ponen con las cervezas..._ 🎾🔥"
         }
-    ]
+    ],
+    "borrador_semana": {
+        "encuesta": [
+            {
+                "Jugador": "Jorge",
+                "Lado": "Indiferente",
+                "Puntos": 49.0,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": true,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Gabriel",
+                "Lado": "Drive",
+                "Puntos": 91.0,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": true,
+                "Jueves": true,
+                "Viernes": false,
+                "Máx Partidos": 2
+            },
+            {
+                "Jugador": "Osvaldo",
+                "Lado": "Indiferente",
+                "Puntos": 76.5,
+                "Lunes": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": true,
+                "Viernes": false,
+                "Máx Partidos": 2
+            },
+            {
+                "Jugador": "Pancho",
+                "Lado": "Indiferente",
+                "Puntos": 7.0,
+                "Lunes": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Max",
+                "Lado": "Drive",
+                "Puntos": 0.0,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": false,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Pablo Pancho",
+                "Lado": "Indiferente",
+                "Puntos": 7.0,
+                "Lunes": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Pablo V",
+                "Lado": "Indiferente",
+                "Puntos": 81.0,
+                "Lunes": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Felipe",
+                "Lado": "Indiferente",
+                "Puntos": 28.5,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": true,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Nico",
+                "Lado": "Indiferente",
+                "Puntos": 35.5,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": false,
+                "Jueves": true,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Jaime",
+                "Lado": "Indiferente",
+                "Puntos": 0.0,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": true,
+                "Jueves": false,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Manuel",
+                "Lado": "Indiferente",
+                "Puntos": 0.0,
+                "Lunes": false,
+                "Martes": false,
+                "Miércoles": false,
+                "Jueves": true,
+                "Viernes": false,
+                "Máx Partidos": 1
+            }
+        ],
+        "marcador_en_curso": null
+    }
 }
