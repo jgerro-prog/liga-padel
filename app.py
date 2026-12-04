@@ -347,7 +347,10 @@ def analizar_cupos_dia(dia, elegidos_4, todos_disp_dia, disp_por_jug, mapa_jug):
     suplentes = [j for j in todos_disp_dia if j not in elegidos_4]
     nota_empate = ""
     if suplentes and elegidos_4:
-        crit = lambda x: (len(disp_por_jug.get(x, [])), mapa_jug[x]["semanas_jugadas"])
+        crit = lambda x: (
+            len(disp_por_jug.get(x, [])),
+            int(mapa_jug.get(x, {}).get("semanas_jugadas", 0)),
+        )
         ultimo_adentro = elegidos_4[-1]
         criterio_corte = crit(ultimo_adentro)
         empatados_afuera = [s for s in suplentes if crit(s) == criterio_corte]
