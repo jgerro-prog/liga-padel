@@ -127,7 +127,224 @@
         "Gabriel|Manuel": 0.8
     },
     "partidos_semana": [],
-    "cartelera_sugerida": [],
+    "cartelera_sugerida": [
+        {
+            "dia": "Martes",
+            "dias_alternativos": [
+                "Martes",
+                "Jueves"
+            ],
+            "variantes_por_dia": {
+                "Martes": [
+                    "Nico",
+                    "Jorge",
+                    "Jaime",
+                    "Manuel"
+                ],
+                "Jueves": [
+                    "Nico",
+                    "Jorge",
+                    "Jaime",
+                    "Manuel"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [],
+                "Martes": [
+                    "Pancho",
+                    "Max",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Jorge",
+                    "Gabriel",
+                    "Osvaldo",
+                    "Felipe"
+                ],
+                "Miércoles": [],
+                "Jueves": [
+                    "Pancho",
+                    "Max",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Jorge",
+                    "Gabriel",
+                    "Osvaldo",
+                    "Felipe"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Gabriel",
+                "Osvaldo",
+                "Felipe"
+            ],
+            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Jorge, Gabriel, Osvaldo, Felipe tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "cancha": 1,
+            "titulo_cancha": "Cancha 1 ⭐ (Estelar - Top Ranking)",
+            "jugadores": [
+                "Nico",
+                "Jorge",
+                "Jaime",
+                "Manuel"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Nico",
+                        "Manuel"
+                    ],
+                    "pareja_2": [
+                        "Jorge",
+                        "Jaime"
+                    ],
+                    "prob_1": 44.7,
+                    "prob_2": 55.3,
+                    "desequilibrio": 0.053118039940319994
+                },
+                {
+                    "pareja_1": [
+                        "Nico",
+                        "Jorge"
+                    ],
+                    "pareja_2": [
+                        "Jaime",
+                        "Manuel"
+                    ],
+                    "prob_1": 55.5,
+                    "prob_2": 44.5,
+                    "desequilibrio": 0.0549670321051734
+                },
+                {
+                    "pareja_1": [
+                        "Nico",
+                        "Jaime"
+                    ],
+                    "pareja_2": [
+                        "Jorge",
+                        "Manuel"
+                    ],
+                    "prob_1": 61.3,
+                    "prob_2": 38.7,
+                    "desequilibrio": 0.11334161512972585
+                }
+            ],
+            "opcion_elegida": 0
+        },
+        {
+            "dia": "Martes",
+            "dias_alternativos": [
+                "Martes",
+                "Jueves"
+            ],
+            "variantes_por_dia": {
+                "Martes": [
+                    "Pancho",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Max"
+                ],
+                "Jueves": [
+                    "Pancho",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Max"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [],
+                "Martes": [
+                    "Pancho",
+                    "Max",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Jorge",
+                    "Gabriel",
+                    "Osvaldo",
+                    "Felipe"
+                ],
+                "Miércoles": [],
+                "Jueves": [
+                    "Pancho",
+                    "Max",
+                    "Pablo Pancho",
+                    "Pablo V",
+                    "Jaime",
+                    "Manuel",
+                    "Nico",
+                    "Jorge",
+                    "Gabriel",
+                    "Osvaldo",
+                    "Felipe"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Gabriel",
+                "Osvaldo",
+                "Felipe"
+            ],
+            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Jorge, Gabriel, Osvaldo, Felipe tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "cancha": 2,
+            "titulo_cancha": "Cancha 2 🔥 (Retadores)",
+            "jugadores": [
+                "Pancho",
+                "Pablo Pancho",
+                "Pablo V",
+                "Max"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Pancho",
+                        "Pablo Pancho"
+                    ],
+                    "pareja_2": [
+                        "Pablo V",
+                        "Max"
+                    ],
+                    "prob_1": 50.0,
+                    "prob_2": 50.0,
+                    "desequilibrio": 0.0
+                },
+                {
+                    "pareja_1": [
+                        "Pancho",
+                        "Pablo V"
+                    ],
+                    "pareja_2": [
+                        "Pablo Pancho",
+                        "Max"
+                    ],
+                    "prob_1": 50.0,
+                    "prob_2": 50.0,
+                    "desequilibrio": 0.0
+                },
+                {
+                    "pareja_1": [
+                        "Pancho",
+                        "Max"
+                    ],
+                    "pareja_2": [
+                        "Pablo Pancho",
+                        "Pablo V"
+                    ],
+                    "prob_1": 50.0,
+                    "prob_2": 50.0,
+                    "desequilibrio": 0.0
+                }
+            ],
+            "opcion_elegida": 0
+        }
+    ],
     "historial_partidos": [
         {
             "temporada": 1,
