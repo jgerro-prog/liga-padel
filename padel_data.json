@@ -32,7 +32,7 @@
         },
         {
             "id": "j4",
-            "nombre": "Pancho",
+            "nombre": "Pancho Valenz",
             "lado": "Indiferente",
             "elo": 961.3,
             "puntos": 24.0,
@@ -52,7 +52,7 @@
         },
         {
             "id": "j6",
-            "nombre": "Pablo Pancho",
+            "nombre": "Pablo Valenz",
             "lado": "Indiferente",
             "elo": 994.7,
             "puntos": 50.5,
@@ -62,7 +62,7 @@
         },
         {
             "id": "j7",
-            "nombre": "Pablo V",
+            "nombre": "Pablo Villeg",
             "lado": "Indiferente",
             "elo": 1015.1,
             "puntos": 98.0,
@@ -115,13 +115,13 @@
     "semana_actual": 4,
     "castigo_inactividad_elo": 5.0,
     "quimica": {
-        "Gabriel|Pablo V": 4.1,
+        "Gabriel|Pablo Villeg": 4.1,
         "Jorge|Osvaldo": 3.9,
         "Felipe|Gabriel": -7.8,
-        "Pablo Pancho|Pancho": -4.0,
+        "Pablo Valenz|Pancho Valenz": -4.0,
         "Nico|Osvaldo": 3.0,
-        "Pablo V|Pancho": -4.1,
-        "Osvaldo|Pablo Pancho": 4.1,
+        "Pablo Villeg|Pancho Valenz": -4.1,
+        "Osvaldo|Pablo Valenz": 4.1,
         "Gabriel|Jaime": 3.8,
         "Felipe|Jorge": -3.8,
         "Gabriel|Manuel": 0.8
@@ -133,7 +133,7 @@
             "temporada": 1,
             "semana": 1,
             "pareja_1": [
-                "Pablo V",
+                "Pablo Villeg",
                 "Gabriel"
             ],
             "pareja_2": [
@@ -165,11 +165,11 @@
             "temporada": 2,
             "semana": 1,
             "pareja_1": [
-                "Pancho",
-                "Pablo Pancho"
+                "Pancho Valenz",
+                "Pablo Valenz"
             ],
             "pareja_2": [
-                "Pablo V",
+                "Pablo Villeg",
                 "Gabriel"
             ],
             "marcador": "5-7 / 3-6 / 3-6",
@@ -185,7 +185,7 @@
                 "Osvaldo"
             ],
             "pareja_2": [
-                "Pablo V",
+                "Pablo Villeg",
                 "Gabriel"
             ],
             "marcador": "1-6 / 6-3 / 4-6",
@@ -213,11 +213,11 @@
             "temporada": 2,
             "semana": 3,
             "pareja_1": [
-                "Pancho",
-                "Pablo V"
+                "Pancho Valenz",
+                "Pablo Villeg"
             ],
             "pareja_2": [
-                "Pablo Pancho",
+                "Pablo Valenz",
                 "Osvaldo"
             ],
             "marcador": "3-6 / 6-3 / 1-6 / 0-6 / 6-2",
