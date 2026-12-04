@@ -826,6 +826,7 @@ with tab2:
         ]
         def_stb = bool(borrador_m.get("super_tb", False))
 
+        firma_pre = "manual"
         if datos["cartelera_sugerida"]:
             textos_sug = [
                 f"{c['dia']} ({c.get('titulo_cancha', 'Cancha')}): {'/'.join(c['opciones'][c['opcion_elegida']]['pareja_1'])} vs {'/'.join(c['opciones'][c['opcion_elegida']]['pareja_2'])}"
@@ -836,22 +837,26 @@ with tab2:
                 range(len(textos_sug)),
                 index=len(textos_sug) - 1 if borrador_m else 0,
                 format_func=lambda i: textos_sug[i],
+                key="sel_partido_programado",
             )
             if idx_pre < len(datos["cartelera_sugerida"]):
                 op_sel = datos["cartelera_sugerida"][idx_pre]["opciones"][datos["cartelera_sugerida"][idx_pre]["opcion_elegida"]]
                 if all(n in lista_nombres for n in op_sel["pareja_1"] + op_sel["pareja_2"]):
                     def_j1, def_j2 = op_sel["pareja_1"]
                     def_j3, def_j4 = op_sel["pareja_2"]
+                    firma_pre = f"prog_{idx_pre}_{'_'.join(def_j1 + def_j2 + def_j3 + def_j4)}"
+            elif borrador_m:
+                firma_pre = "borrador_guardado"
 
         col_p1, col_p2 = st.columns(2)
         with col_p1:
             st.markdown("#### 🟦 Pareja 1 (En Cancha)")
-            p1_a = st.selectbox("Jugador 1A", lista_nombres, index=lista_nombres.index(def_j1), key="sel_p1a")
-            p1_b = st.selectbox("Jugador 1B", lista_nombres, index=lista_nombres.index(def_j2), key="sel_p1b")
+            p1_a = st.selectbox("Jugador 1A", lista_nombres, index=lista_nombres.index(def_j1), key=f"sel_p1a_{firma_pre}")
+            p1_b = st.selectbox("Jugador 1B", lista_nombres, index=lista_nombres.index(def_j2), key=f"sel_p1b_{firma_pre}")
         with col_p2:
             st.markdown("#### 🟧 Pareja 2 (En Cancha)")
-            p2_a = st.selectbox("Jugador 2A", lista_nombres, index=lista_nombres.index(def_j3), key="sel_p2a")
-            p2_b = st.selectbox("Jugador 2B", lista_nombres, index=lista_nombres.index(def_j4), key="sel_p2b")
+            p2_a = st.selectbox("Jugador 2A", lista_nombres, index=lista_nombres.index(def_j3), key=f"sel_p2a_{firma_pre}")
+            p2_b = st.selectbox("Jugador 2B", lista_nombres, index=lista_nombres.index(def_j4), key=f"sel_p2b_{firma_pre}")
 
         st.markdown("#### 🔢 Marcador por Set (Hasta 5 Sets)")
         cs1, cs2, cs3, cs4, cs5 = st.columns(5)
