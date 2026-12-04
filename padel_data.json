@@ -121,7 +121,41 @@
         "Pablo Pancho|Pancho": -4.0,
         "Nico|Osvaldo": 3.8
     },
-    "partidos_semana": [],
+    "partidos_semana": [
+        {
+            "pareja_1": [
+                "Pancho",
+                "Pablo V"
+            ],
+            "pareja_2": [
+                "Pablo Pancho",
+                "Osvaldo"
+            ],
+            "sets": [
+                {
+                    "g1": 3,
+                    "g2": 6
+                },
+                {
+                    "g1": 6,
+                    "g2": 3
+                },
+                {
+                    "g1": 1,
+                    "g2": 6
+                },
+                {
+                    "g1": 0,
+                    "g2": 6
+                },
+                {
+                    "g1": 6,
+                    "g2": 2
+                }
+            ],
+            "super_tb": false
+        }
+    ],
     "cartelera_sugerida": [
         {
             "dia": "Martes",
