@@ -173,8 +173,8 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
+                    "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -182,7 +182,6 @@
                 ],
                 "Jueves": [
                     "Jaime",
-                    "Manuel",
                     "Nico",
                     "Jorge",
                     "Felipe",
@@ -258,13 +257,13 @@
                     "Gabriel",
                     "Osvaldo",
                     "Pablo Villeg",
-                    "Jorge"
+                    "Felipe"
                 ],
                 "Jueves": [
                     "Gabriel",
                     "Osvaldo",
                     "Pablo Villeg",
-                    "Jorge"
+                    "Felipe"
                 ]
             },
             "todos_disp_por_dia": {
@@ -279,8 +278,8 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
+                    "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -288,7 +287,6 @@
                 ],
                 "Jueves": [
                     "Jaime",
-                    "Manuel",
                     "Nico",
                     "Jorge",
                     "Felipe",
@@ -306,21 +304,21 @@
                 "Gabriel",
                 "Osvaldo",
                 "Pablo Villeg",
-                "Jorge"
+                "Felipe"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Gabriel",
-                        "Jorge"
+                        "Felipe"
                     ],
                     "pareja_2": [
                         "Osvaldo",
                         "Pablo Villeg"
                     ],
-                    "prob_1": 47.7,
-                    "prob_2": 52.3,
-                    "desequilibrio": 0.022650558477061267
+                    "prob_1": 45.0,
+                    "prob_2": 55.0,
+                    "desequilibrio": 0.05048425866431577
                 },
                 {
                     "pareja_1": [
@@ -329,11 +327,11 @@
                     ],
                     "pareja_2": [
                         "Osvaldo",
-                        "Jorge"
+                        "Felipe"
                     ],
-                    "prob_1": 53.1,
-                    "prob_2": 46.9,
-                    "desequilibrio": 0.03068650412518248
+                    "prob_1": 55.3,
+                    "prob_2": 44.7,
+                    "desequilibrio": 0.052904599113012596
                 },
                 {
                     "pareja_1": [
@@ -342,11 +340,11 @@
                     ],
                     "pareja_2": [
                         "Pablo Villeg",
-                        "Jorge"
+                        "Felipe"
                     ],
-                    "prob_1": 54.3,
-                    "prob_2": 45.7,
-                    "desequilibrio": 0.043280749897500526
+                    "prob_1": 56.0,
+                    "prob_2": 44.0,
+                    "desequilibrio": 0.059866467904292175
                 }
             ],
             "opcion_elegida": 0
@@ -358,8 +356,8 @@
             ],
             "variantes_por_dia": {
                 "Miércoles": [
-                    "Felipe",
                     "Pancho Valenz",
+                    "Manuel",
                     "Felipe Estibill",
                     "Pablo Estibill"
                 ]
@@ -376,8 +374,8 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
+                    "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -385,7 +383,6 @@
                 ],
                 "Jueves": [
                     "Jaime",
-                    "Manuel",
                     "Nico",
                     "Jorge",
                     "Felipe",
@@ -400,50 +397,50 @@
             "cancha": 2,
             "titulo_cancha": "Cancha 2 🔥 (Retadores)",
             "jugadores": [
-                "Felipe",
                 "Pancho Valenz",
+                "Manuel",
                 "Felipe Estibill",
                 "Pablo Estibill"
             ],
             "opciones": [
                 {
                     "pareja_1": [
-                        "Felipe",
-                        "Felipe Estibill"
-                    ],
-                    "pareja_2": [
                         "Pancho Valenz",
-                        "Pablo Estibill"
-                    ],
-                    "prob_1": 49.5,
-                    "prob_2": 50.5,
-                    "desequilibrio": 0.00460503997097661
-                },
-                {
-                    "pareja_1": [
-                        "Felipe",
-                        "Pablo Estibill"
-                    ],
-                    "pareja_2": [
-                        "Pancho Valenz",
-                        "Felipe Estibill"
-                    ],
-                    "prob_1": 49.5,
-                    "prob_2": 50.5,
-                    "desequilibrio": 0.00460503997097661
-                },
-                {
-                    "pareja_1": [
-                        "Felipe",
-                        "Pancho Valenz"
+                        "Manuel"
                     ],
                     "pareja_2": [
                         "Felipe Estibill",
                         "Pablo Estibill"
                     ],
-                    "prob_1": 51.2,
-                    "prob_2": 48.8,
-                    "desequilibrio": 0.011654725555570344
+                    "prob_1": 47.4,
+                    "prob_2": 52.6,
+                    "desequilibrio": 0.02580916736336969
+                },
+                {
+                    "pareja_1": [
+                        "Pancho Valenz",
+                        "Felipe Estibill"
+                    ],
+                    "pareja_2": [
+                        "Manuel",
+                        "Pablo Estibill"
+                    ],
+                    "prob_1": 54.2,
+                    "prob_2": 45.8,
+                    "desequilibrio": 0.041994965173797416
+                },
+                {
+                    "pareja_1": [
+                        "Pancho Valenz",
+                        "Pablo Estibill"
+                    ],
+                    "pareja_2": [
+                        "Manuel",
+                        "Felipe Estibill"
+                    ],
+                    "prob_1": 54.2,
+                    "prob_2": 45.8,
+                    "desequilibrio": 0.041994965173797416
                 }
             ],
             "opcion_elegida": 0
@@ -456,8 +453,8 @@
             "variantes_por_dia": {
                 "Jueves": [
                     "Jaime",
-                    "Manuel",
                     "Nico",
+                    "Jorge",
                     "Pablo Villeg"
                 ]
             },
@@ -473,8 +470,8 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
+                    "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -482,7 +479,6 @@
                 ],
                 "Jueves": [
                     "Jaime",
-                    "Manuel",
                     "Nico",
                     "Jorge",
                     "Felipe",
@@ -493,7 +489,6 @@
                 "Viernes": []
             },
             "suplentes": [
-                "Jorge",
                 "Felipe",
                 "Gabriel",
                 "Osvaldo"
@@ -503,8 +498,8 @@
             "titulo_cancha": "Cancha 1",
             "jugadores": [
                 "Jaime",
-                "Manuel",
                 "Nico",
+                "Jorge",
                 "Pablo Villeg"
             ],
             "opciones": [
@@ -514,25 +509,25 @@
                         "Pablo Villeg"
                     ],
                     "pareja_2": [
-                        "Manuel",
-                        "Nico"
+                        "Nico",
+                        "Jorge"
                     ],
-                    "prob_1": 57.9,
-                    "prob_2": 42.1,
-                    "desequilibrio": 0.07919841625999813
+                    "prob_1": 52.6,
+                    "prob_2": 47.4,
+                    "desequilibrio": 0.02559387039459593
                 },
                 {
                     "pareja_1": [
                         "Jaime",
-                        "Manuel"
+                        "Jorge"
                     ],
                     "pareja_2": [
                         "Nico",
                         "Pablo Villeg"
                     ],
-                    "prob_1": 41.9,
-                    "prob_2": 58.1,
-                    "desequilibrio": 0.08102123899592428
+                    "prob_1": 47.3,
+                    "prob_2": 52.7,
+                    "desequilibrio": 0.027459452789124483
                 },
                 {
                     "pareja_1": [
@@ -540,12 +535,12 @@
                         "Nico"
                     ],
                     "pareja_2": [
-                        "Manuel",
+                        "Jorge",
                         "Pablo Villeg"
                     ],
-                    "prob_1": 58.8,
-                    "prob_2": 41.2,
-                    "desequilibrio": 0.08787163517165453
+                    "prob_1": 53.4,
+                    "prob_2": 46.6,
+                    "desequilibrio": 0.03448394472683147
                 }
             ],
             "opcion_elegida": 0
@@ -784,7 +779,7 @@
                 "Puntos": 56.0,
                 "Lunes": false,
                 "Martes": false,
-                "Miércoles": true,
+                "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
@@ -894,8 +889,8 @@
                 "Puntos": 23.0,
                 "Lunes": false,
                 "Martes": false,
-                "Miércoles": false,
-                "Jueves": true,
+                "Miércoles": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
