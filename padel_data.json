@@ -175,7 +175,6 @@
                     "Pablo Estibill",
                     "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -184,7 +183,6 @@
                 "Jueves": [
                     "Jaime",
                     "Nico",
-                    "Manuel",
                     "Jorge",
                     "Felipe",
                     "Gabriel",
@@ -257,14 +255,14 @@
             "variantes_por_dia": {
                 "Miércoles": [
                     "Gabriel",
+                    "Osvaldo",
                     "Pablo Villeg",
-                    "Jorge",
                     "Felipe"
                 ],
                 "Jueves": [
                     "Gabriel",
+                    "Osvaldo",
                     "Pablo Villeg",
-                    "Jorge",
                     "Felipe"
                 ]
             },
@@ -282,7 +280,6 @@
                     "Pablo Estibill",
                     "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -291,7 +288,6 @@
                 "Jueves": [
                     "Jaime",
                     "Nico",
-                    "Manuel",
                     "Jorge",
                     "Felipe",
                     "Gabriel",
@@ -300,16 +296,14 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Osvaldo"
-            ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Pablo Villeg, Gabriel, Osvaldo tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "suplentes": [],
+            "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1 ⭐ (Estelar - Top Ranking)",
             "jugadores": [
                 "Gabriel",
+                "Osvaldo",
                 "Pablo Villeg",
-                "Jorge",
                 "Felipe"
             ],
             "opciones": [
@@ -319,25 +313,12 @@
                         "Felipe"
                     ],
                     "pareja_2": [
-                        "Pablo Villeg",
-                        "Jorge"
+                        "Osvaldo",
+                        "Pablo Villeg"
                     ],
-                    "prob_1": 48.2,
-                    "prob_2": 51.8,
-                    "desequilibrio": 0.017621865515193014
-                },
-                {
-                    "pareja_1": [
-                        "Gabriel",
-                        "Jorge"
-                    ],
-                    "pareja_2": [
-                        "Pablo Villeg",
-                        "Felipe"
-                    ],
-                    "prob_1": 52.7,
-                    "prob_2": 47.3,
-                    "desequilibrio": 0.02710074487930858
+                    "prob_1": 45.0,
+                    "prob_2": 55.0,
+                    "desequilibrio": 0.05048425866431577
                 },
                 {
                     "pareja_1": [
@@ -345,12 +326,25 @@
                         "Pablo Villeg"
                     ],
                     "pareja_2": [
-                        "Jorge",
+                        "Osvaldo",
                         "Felipe"
                     ],
-                    "prob_1": 59.1,
-                    "prob_2": 40.9,
-                    "desequilibrio": 0.09058852859124134
+                    "prob_1": 55.3,
+                    "prob_2": 44.7,
+                    "desequilibrio": 0.052904599113012596
+                },
+                {
+                    "pareja_1": [
+                        "Gabriel",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Pablo Villeg",
+                        "Felipe"
+                    ],
+                    "prob_1": 56.0,
+                    "prob_2": 44.0,
+                    "desequilibrio": 0.059866467904292175
                 }
             ],
             "opcion_elegida": 0
@@ -382,7 +376,6 @@
                     "Pablo Estibill",
                     "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -391,7 +384,6 @@
                 "Jueves": [
                     "Jaime",
                     "Nico",
-                    "Manuel",
                     "Jorge",
                     "Felipe",
                     "Gabriel",
@@ -400,10 +392,8 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Osvaldo"
-            ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Pablo Villeg, Gabriel, Osvaldo tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "suplentes": [],
+            "nota_empate": "",
             "cancha": 2,
             "titulo_cancha": "Cancha 2 🔥 (Retadores)",
             "jugadores": [
@@ -464,7 +454,7 @@
                 "Jueves": [
                     "Jaime",
                     "Nico",
-                    "Osvaldo",
+                    "Jorge",
                     "Pablo Villeg"
                 ]
             },
@@ -482,7 +472,6 @@
                     "Pablo Estibill",
                     "Manuel",
                     "Pancho Valenz",
-                    "Jorge",
                     "Felipe",
                     "Gabriel",
                     "Osvaldo",
@@ -491,7 +480,6 @@
                 "Jueves": [
                     "Jaime",
                     "Nico",
-                    "Manuel",
                     "Jorge",
                     "Felipe",
                     "Gabriel",
@@ -501,59 +489,58 @@
                 "Viernes": []
             },
             "suplentes": [
-                "Manuel",
-                "Jorge",
                 "Felipe",
-                "Gabriel"
+                "Gabriel",
+                "Osvaldo"
             ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Osvaldo, Pablo Villeg, Gabriel tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Pablo Villeg, Gabriel, Osvaldo tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
                 "Jaime",
                 "Nico",
-                "Osvaldo",
+                "Jorge",
                 "Pablo Villeg"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Jaime",
+                        "Pablo Villeg"
+                    ],
+                    "pareja_2": [
+                        "Nico",
+                        "Jorge"
+                    ],
+                    "prob_1": 52.6,
+                    "prob_2": 47.4,
+                    "desequilibrio": 0.02559387039459593
+                },
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Jorge"
+                    ],
+                    "pareja_2": [
+                        "Nico",
+                        "Pablo Villeg"
+                    ],
+                    "prob_1": 47.3,
+                    "prob_2": 52.7,
+                    "desequilibrio": 0.027459452789124483
+                },
+                {
+                    "pareja_1": [
+                        "Jaime",
                         "Nico"
                     ],
                     "pareja_2": [
-                        "Osvaldo",
+                        "Jorge",
                         "Pablo Villeg"
                     ],
-                    "prob_1": 50.2,
-                    "prob_2": 49.8,
-                    "desequilibrio": 0.0015110668669139349
-                },
-                {
-                    "pareja_1": [
-                        "Jaime",
-                        "Osvaldo"
-                    ],
-                    "pareja_2": [
-                        "Nico",
-                        "Pablo Villeg"
-                    ],
-                    "prob_1": 50.6,
-                    "prob_2": 49.4,
-                    "desequilibrio": 0.005540368609435964
-                },
-                {
-                    "pareja_1": [
-                        "Jaime",
-                        "Pablo Villeg"
-                    ],
-                    "pareja_2": [
-                        "Nico",
-                        "Osvaldo"
-                    ],
-                    "prob_1": 48.8,
-                    "prob_2": 51.2,
-                    "desequilibrio": 0.011726642002213183
+                    "prob_1": 53.4,
+                    "prob_2": 46.6,
+                    "desequilibrio": 0.03448394472683147
                 }
             ],
             "opcion_elegida": 0
@@ -792,7 +779,7 @@
                 "Puntos": 56.0,
                 "Lunes": false,
                 "Martes": false,
-                "Miércoles": true,
+                "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
@@ -903,7 +890,7 @@
                 "Lunes": false,
                 "Martes": false,
                 "Miércoles": true,
-                "Jueves": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
