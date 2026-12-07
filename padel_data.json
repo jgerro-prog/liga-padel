@@ -109,6 +109,16 @@
             "semanas_jugadas": 1,
             "semana_ingreso": 3,
             "calibracion": 0
+        },
+        {
+            "id": "jug_12_427",
+            "nombre": "Felipe Estibill",
+            "lado": "Indiferente",
+            "elo": 1000.0,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 4,
+            "calibracion": 3
         }
     ],
     "temporada": 2,
@@ -606,7 +616,7 @@
                 "Máx Partidos": 1
             },
             {
-                "Jugador": "Pancho",
+                "Jugador": "Pancho Valenz",
                 "Lado": "Indiferente",
                 "Puntos": 24.0,
                 "Lunes": false,
@@ -628,7 +638,7 @@
                 "Máx Partidos": 1
             },
             {
-                "Jugador": "Pablo Pancho",
+                "Jugador": "Pablo Valenz",
                 "Lado": "Indiferente",
                 "Puntos": 50.5,
                 "Lunes": false,
@@ -639,7 +649,7 @@
                 "Máx Partidos": 1
             },
             {
-                "Jugador": "Pablo V",
+                "Jugador": "Pablo Villeg",
                 "Lado": "Indiferente",
                 "Puntos": 98.0,
                 "Lunes": false,
@@ -686,6 +696,17 @@
                 "Jugador": "Manuel",
                 "Lado": "Indiferente",
                 "Puntos": 23.0,
+                "Lunes": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": true,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Felipe Estibill",
+                "Lado": "Indiferente",
+                "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
                 "Miércoles": false,
