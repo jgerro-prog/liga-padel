@@ -98,7 +98,7 @@
             "puntos": 45.0,
             "semanas_jugadas": 1,
             "semana_ingreso": 3,
-            "calibracion": 0
+            "calibracion": 1
         },
         {
             "id": "jug_11_158",
@@ -118,7 +118,7 @@
             "puntos": 0.0,
             "semanas_jugadas": 0,
             "semana_ingreso": 4,
-            "calibracion": 3
+            "calibracion": 2
         },
         {
             "id": "jug_13_515",
@@ -128,7 +128,7 @@
             "puntos": 0.0,
             "semanas_jugadas": 0,
             "semana_ingreso": 4,
-            "calibracion": 3
+            "calibracion": 2
         }
     ],
     "temporada": 2,
