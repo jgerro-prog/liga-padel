@@ -119,6 +119,16 @@
             "semanas_jugadas": 0,
             "semana_ingreso": 4,
             "calibracion": 3
+        },
+        {
+            "id": "jug_13_515",
+            "nombre": "Pablo Estibill",
+            "lado": "Indiferente",
+            "elo": 900.0,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 4,
+            "calibracion": 3
         }
     ],
     "temporada": 2,
@@ -705,6 +715,17 @@
             },
             {
                 "Jugador": "Felipe Estibill",
+                "Lado": "Indiferente",
+                "Puntos": 0.0,
+                "Lunes": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": true,
+                "Viernes": false,
+                "Máx Partidos": 1
+            },
+            {
+                "Jugador": "Pablo Estibill",
                 "Lado": "Indiferente",
                 "Puntos": 0.0,
                 "Lunes": false,
