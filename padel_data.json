@@ -385,7 +385,12 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [],
+            "suplentes": [
+                "Jaime",
+                "Nico",
+                "Jorge",
+                "Felipe"
+            ],
             "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1 ⭐ (Estelar - Top Ranking)",
@@ -393,34 +398,34 @@
                 "Gabriel",
                 "Osvaldo",
                 "Pablo Villeg",
-                "Nico"
+                "Manuel"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Gabriel",
-                        "Pablo Villeg"
+                        "Manuel"
                     ],
                     "pareja_2": [
                         "Osvaldo",
-                        "Nico"
+                        "Pablo Villeg"
                     ],
-                    "prob_1": 50.1,
-                    "prob_2": 49.9,
-                    "desequilibrio": 0.0010073796151114367
+                    "prob_1": 42.5,
+                    "prob_2": 57.5,
+                    "desequilibrio": 0.0751947285876553
                 },
                 {
                     "pareja_1": [
                         "Gabriel",
-                        "Nico"
+                        "Pablo Villeg"
                     ],
                     "pareja_2": [
                         "Osvaldo",
-                        "Pablo Villeg"
+                        "Manuel"
                     ],
-                    "prob_1": 50.8,
-                    "prob_2": 49.2,
-                    "desequilibrio": 0.00834609567702349
+                    "prob_1": 59.0,
+                    "prob_2": 41.0,
+                    "desequilibrio": 0.08961386055770815
                 },
                 {
                     "pareja_1": [
@@ -429,11 +434,11 @@
                     ],
                     "pareja_2": [
                         "Pablo Villeg",
-                        "Nico"
+                        "Manuel"
                     ],
-                    "prob_1": 51.2,
-                    "prob_2": 48.8,
-                    "desequilibrio": 0.012373867819315598
+                    "prob_1": 59.6,
+                    "prob_2": 40.4,
+                    "desequilibrio": 0.09642135101038629
                 }
             ],
             "opcion_elegida": 0
