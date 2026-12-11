@@ -245,6 +245,39 @@
                 }
             ],
             "super_tb": false
+        },
+        {
+            "pareja_1": [
+                "Jorge",
+                "Felipe"
+            ],
+            "pareja_2": [
+                "Jaime",
+                "Nico"
+            ],
+            "sets": [
+                {
+                    "g1": 5,
+                    "g2": 7
+                },
+                {
+                    "g1": 6,
+                    "g2": 1
+                },
+                {
+                    "g1": 0,
+                    "g2": 6
+                },
+                {
+                    "g1": 4,
+                    "g2": 6
+                },
+                {
+                    "g1": 0,
+                    "g2": 0
+                }
+            ],
+            "super_tb": false
         }
     ],
     "cartelera_sugerida": [
