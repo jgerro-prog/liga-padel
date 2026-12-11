@@ -146,7 +146,41 @@
         "Felipe|Jorge": -3.8,
         "Gabriel|Manuel": 0.8
     },
-    "partidos_semana": [],
+    "partidos_semana": [
+        {
+            "pareja_1": [
+                "Pablo Valenz",
+                "Osvaldo"
+            ],
+            "pareja_2": [
+                "Pancho Valenz",
+                "Gabriel"
+            ],
+            "sets": [
+                {
+                    "g1": 2,
+                    "g2": 6
+                },
+                {
+                    "g1": 6,
+                    "g2": 7
+                },
+                {
+                    "g1": 6,
+                    "g2": 2
+                },
+                {
+                    "g1": 4,
+                    "g2": 3
+                },
+                {
+                    "g1": 0,
+                    "g2": 0
+                }
+            ],
+            "super_tb": false
+        }
+    ],
     "cartelera_sugerida": [
         {
             "dia": "Martes",
