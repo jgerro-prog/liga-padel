@@ -485,7 +485,12 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [],
+            "suplentes": [
+                "Manuel",
+                "Gabriel",
+                "Osvaldo",
+                "Pablo Villeg"
+            ],
             "nota_empate": "",
             "cancha": 2,
             "titulo_cancha": "Cancha 2 🔥 (Retadores)",
@@ -493,35 +498,9 @@
                 "Jorge",
                 "Jaime",
                 "Felipe",
-                "Manuel"
+                "Nico"
             ],
             "opciones": [
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Felipe"
-                    ],
-                    "pareja_2": [
-                        "Jaime",
-                        "Manuel"
-                    ],
-                    "prob_1": 50.2,
-                    "prob_2": 49.8,
-                    "desequilibrio": 0.0019427963947877824
-                },
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Manuel"
-                    ],
-                    "pareja_2": [
-                        "Jaime",
-                        "Felipe"
-                    ],
-                    "prob_1": 43.3,
-                    "prob_2": 56.7,
-                    "desequilibrio": 0.06715818807135476
-                },
                 {
                     "pareja_1": [
                         "Jorge",
@@ -529,11 +508,37 @@
                     ],
                     "pareja_2": [
                         "Felipe",
-                        "Manuel"
+                        "Nico"
                     ],
-                    "prob_1": 60.0,
-                    "prob_2": 40.0,
-                    "desequilibrio": 0.0997423080826576
+                    "prob_1": 51.6,
+                    "prob_2": 48.4,
+                    "desequilibrio": 0.015824985264735192
+                },
+                {
+                    "pareja_1": [
+                        "Jorge",
+                        "Nico"
+                    ],
+                    "pareja_2": [
+                        "Jaime",
+                        "Felipe"
+                    ],
+                    "prob_1": 51.8,
+                    "prob_2": 48.2,
+                    "desequilibrio": 0.017693731556589598
+                },
+                {
+                    "pareja_1": [
+                        "Jorge",
+                        "Felipe"
+                    ],
+                    "pareja_2": [
+                        "Jaime",
+                        "Nico"
+                    ],
+                    "prob_1": 41.7,
+                    "prob_2": 58.3,
+                    "desequilibrio": 0.0825619039269751
                 }
             ],
             "opcion_elegida": 0
