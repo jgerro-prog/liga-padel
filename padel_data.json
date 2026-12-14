@@ -161,7 +161,7 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
-                    "Jorge",
+                    "Gabriel",
                     "Osvaldo"
                 ]
             },
@@ -190,56 +190,56 @@
                 "Viernes": []
             },
             "suplentes": [
-                "Gabriel"
+                "Jorge"
             ],
-            "nota_empate": "",
+            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Osvaldo, Jorge tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
                 "Felipe Estibill",
                 "Pablo Estibill",
-                "Jorge",
+                "Gabriel",
                 "Osvaldo"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Felipe Estibill",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Gabriel"
+                    ],
+                    "prob_1": 51.4,
+                    "prob_2": 48.6,
+                    "desequilibrio": 0.01352438766194286
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Gabriel"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 48.6,
+                    "prob_2": 51.4,
+                    "desequilibrio": 0.013524387661942916
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
                         "Pablo Estibill"
                     ],
                     "pareja_2": [
-                        "Jorge",
+                        "Gabriel",
                         "Osvaldo"
                     ],
-                    "prob_1": 46.9,
-                    "prob_2": 53.1,
-                    "desequilibrio": 0.030829871093066286
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Jorge"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Osvaldo"
-                    ],
-                    "prob_1": 44.9,
-                    "prob_2": 55.1,
-                    "desequilibrio": 0.05055547984967562
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Osvaldo"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Jorge"
-                    ],
-                    "prob_1": 55.1,
-                    "prob_2": 44.9,
-                    "desequilibrio": 0.05055547984967568
+                    "prob_1": 43.8,
+                    "prob_2": 56.2,
+                    "desequilibrio": 0.062134776433868
                 }
             ],
             "opcion_elegida": 0
@@ -251,10 +251,10 @@
             ],
             "variantes_por_dia": {
                 "Jueves": [
-                    "Jaime",
-                    "Manuel",
-                    "Pancho Valenz",
-                    "Nico"
+                    "Gabriel",
+                    "Osvaldo",
+                    "Nico",
+                    "Jaime"
                 ]
             },
             "todos_disp_por_dia": {
@@ -281,60 +281,145 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Felipe",
-                "Jorge",
-                "Osvaldo",
-                "Gabriel"
-            ],
+            "suplentes": [],
             "nota_empate": "",
             "cancha": 1,
-            "titulo_cancha": "Cancha 1",
+            "titulo_cancha": "Cancha 1 ⭐ (Estelar - Top Ranking)",
             "jugadores": [
-                "Jaime",
-                "Manuel",
-                "Pancho Valenz",
-                "Nico"
+                "Gabriel",
+                "Osvaldo",
+                "Nico",
+                "Jaime"
             ],
             "opciones": [
                 {
                     "pareja_1": [
-                        "Jaime",
+                        "Gabriel",
+                        "Jaime"
+                    ],
+                    "pareja_2": [
+                        "Osvaldo",
+                        "Nico"
+                    ],
+                    "prob_1": 49.6,
+                    "prob_2": 50.4,
+                    "desequilibrio": 0.004317239755059765
+                },
+                {
+                    "pareja_1": [
+                        "Gabriel",
+                        "Nico"
+                    ],
+                    "pareja_2": [
+                        "Osvaldo",
+                        "Jaime"
+                    ],
+                    "prob_1": 47.8,
+                    "prob_2": 52.2,
+                    "desequilibrio": 0.02157333305114545
+                },
+                {
+                    "pareja_1": [
+                        "Gabriel",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Nico",
+                        "Jaime"
+                    ],
+                    "prob_1": 47.7,
+                    "prob_2": 52.3,
+                    "desequilibrio": 0.022865978601864234
+                }
+            ],
+            "opcion_elegida": 0
+        },
+        {
+            "dia": "Jueves",
+            "dias_alternativos": [
+                "Jueves"
+            ],
+            "variantes_por_dia": {
+                "Jueves": [
+                    "Jorge",
+                    "Pancho Valenz",
+                    "Felipe",
+                    "Manuel"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [],
+                "Martes": [
+                    "Gabriel"
+                ],
+                "Miércoles": [
+                    "Felipe Estibill",
+                    "Pablo Estibill",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ],
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Pancho Valenz",
+                    "Nico",
+                    "Felipe",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [],
+            "nota_empate": "",
+            "cancha": 2,
+            "titulo_cancha": "Cancha 2 🔥 (Retadores)",
+            "jugadores": [
+                "Jorge",
+                "Pancho Valenz",
+                "Felipe",
+                "Manuel"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Jorge",
                         "Manuel"
                     ],
                     "pareja_2": [
                         "Pancho Valenz",
-                        "Nico"
+                        "Felipe"
                     ],
-                    "prob_1": 46.7,
-                    "prob_2": 53.3,
-                    "desequilibrio": 0.03312303457013682
+                    "prob_1": 47.6,
+                    "prob_2": 52.4,
+                    "desequilibrio": 0.024445461120661316
                 },
                 {
                     "pareja_1": [
-                        "Jaime",
-                        "Pancho Valenz"
+                        "Jorge",
+                        "Felipe"
                     ],
                     "pareja_2": [
-                        "Manuel",
-                        "Nico"
+                        "Pancho Valenz",
+                        "Manuel"
                     ],
-                    "prob_1": 54.9,
-                    "prob_2": 45.1,
-                    "desequilibrio": 0.049130666143645585
+                    "prob_1": 54.0,
+                    "prob_2": 46.0,
+                    "desequilibrio": 0.040494176895285006
                 },
                 {
                     "pareja_1": [
-                        "Jaime",
-                        "Nico"
-                    ],
-                    "pareja_2": [
-                        "Manuel",
+                        "Jorge",
                         "Pancho Valenz"
                     ],
-                    "prob_1": 67.1,
-                    "prob_2": 32.9,
-                    "desequilibrio": 0.17117706183614734
+                    "pareja_2": [
+                        "Felipe",
+                        "Manuel"
+                    ],
+                    "prob_1": 55.8,
+                    "prob_2": 44.2,
+                    "desequilibrio": 0.05773765385297702
                 }
             ],
             "opcion_elegida": 0
@@ -651,7 +736,7 @@
                 "Miércoles": true,
                 "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 1
+                "Máx Partidos": 2
             },
             {
                 "Jugador": "Osvaldo",
@@ -662,7 +747,7 @@
                 "Miércoles": true,
                 "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 1
+                "Máx Partidos": 2
             },
             {
                 "Jugador": "Pancho Valenz",
