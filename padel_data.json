@@ -151,7 +151,195 @@
         "Jaime|Nico": 3.3
     },
     "partidos_semana": [],
-    "cartelera_sugerida": [],
+    "cartelera_sugerida": [
+        {
+            "dia": "Miércoles",
+            "dias_alternativos": [
+                "Miércoles"
+            ],
+            "variantes_por_dia": {
+                "Miércoles": [
+                    "Felipe Estibill",
+                    "Pablo Estibill",
+                    "Jorge",
+                    "Osvaldo"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [],
+                "Martes": [
+                    "Gabriel"
+                ],
+                "Miércoles": [
+                    "Felipe Estibill",
+                    "Pablo Estibill",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ],
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Pancho Valenz",
+                    "Nico",
+                    "Felipe",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Gabriel"
+            ],
+            "nota_empate": "",
+            "cancha": 1,
+            "titulo_cancha": "Cancha 1",
+            "jugadores": [
+                "Felipe Estibill",
+                "Pablo Estibill",
+                "Jorge",
+                "Osvaldo"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Pablo Estibill"
+                    ],
+                    "pareja_2": [
+                        "Jorge",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 46.9,
+                    "prob_2": 53.1,
+                    "desequilibrio": 0.030829871093066286
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Jorge"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 44.9,
+                    "prob_2": 55.1,
+                    "desequilibrio": 0.05055547984967562
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Jorge"
+                    ],
+                    "prob_1": 55.1,
+                    "prob_2": 44.9,
+                    "desequilibrio": 0.05055547984967568
+                }
+            ],
+            "opcion_elegida": 0
+        },
+        {
+            "dia": "Jueves",
+            "dias_alternativos": [
+                "Jueves"
+            ],
+            "variantes_por_dia": {
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Pancho Valenz",
+                    "Nico"
+                ]
+            },
+            "todos_disp_por_dia": {
+                "Lunes": [],
+                "Martes": [
+                    "Gabriel"
+                ],
+                "Miércoles": [
+                    "Felipe Estibill",
+                    "Pablo Estibill",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ],
+                "Jueves": [
+                    "Jaime",
+                    "Manuel",
+                    "Pancho Valenz",
+                    "Nico",
+                    "Felipe",
+                    "Jorge",
+                    "Osvaldo",
+                    "Gabriel"
+                ],
+                "Viernes": []
+            },
+            "suplentes": [
+                "Felipe",
+                "Jorge",
+                "Osvaldo",
+                "Gabriel"
+            ],
+            "nota_empate": "",
+            "cancha": 1,
+            "titulo_cancha": "Cancha 1",
+            "jugadores": [
+                "Jaime",
+                "Manuel",
+                "Pancho Valenz",
+                "Nico"
+            ],
+            "opciones": [
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Manuel"
+                    ],
+                    "pareja_2": [
+                        "Pancho Valenz",
+                        "Nico"
+                    ],
+                    "prob_1": 46.7,
+                    "prob_2": 53.3,
+                    "desequilibrio": 0.03312303457013682
+                },
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Pancho Valenz"
+                    ],
+                    "pareja_2": [
+                        "Manuel",
+                        "Nico"
+                    ],
+                    "prob_1": 54.9,
+                    "prob_2": 45.1,
+                    "desequilibrio": 0.049130666143645585
+                },
+                {
+                    "pareja_1": [
+                        "Jaime",
+                        "Nico"
+                    ],
+                    "pareja_2": [
+                        "Manuel",
+                        "Pancho Valenz"
+                    ],
+                    "prob_1": 67.1,
+                    "prob_2": 32.9,
+                    "desequilibrio": 0.17117706183614734
+                }
+            ],
+            "opcion_elegida": 0
+        }
+    ],
     "historial_partidos": [
         {
             "temporada": 1,
@@ -448,8 +636,8 @@
                 "Lado": "Indiferente",
                 "Puntos": 68.5,
                 "Lunes": false,
-                "Martes": true,
-                "Miércoles": false,
+                "Martes": false,
+                "Miércoles": true,
                 "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
@@ -460,7 +648,7 @@
                 "Puntos": 173.5,
                 "Lunes": false,
                 "Martes": true,
-                "Miércoles": false,
+                "Miércoles": true,
                 "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
@@ -470,8 +658,8 @@
                 "Lado": "Indiferente",
                 "Puntos": 172.5,
                 "Lunes": false,
-                "Martes": true,
-                "Miércoles": false,
+                "Martes": false,
+                "Miércoles": true,
                 "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
@@ -481,7 +669,7 @@
                 "Lado": "Indiferente",
                 "Puntos": 56.5,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
@@ -492,9 +680,9 @@
                 "Lado": "Drive",
                 "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
-                "Jueves": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
@@ -503,9 +691,9 @@
                 "Lado": "Indiferente",
                 "Puntos": 78.0,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
-                "Jueves": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
@@ -514,9 +702,9 @@
                 "Lado": "Indiferente",
                 "Puntos": 145.5,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
-                "Jueves": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
@@ -525,7 +713,7 @@
                 "Lado": "Indiferente",
                 "Puntos": 48.0,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
@@ -536,7 +724,7 @@
                 "Lado": "Indiferente",
                 "Puntos": 105.0,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
@@ -547,7 +735,7 @@
                 "Lado": "Indiferente",
                 "Puntos": 87.5,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
@@ -558,7 +746,7 @@
                 "Lado": "Indiferente",
                 "Puntos": 35.5,
                 "Lunes": false,
-                "Martes": true,
+                "Martes": false,
                 "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
@@ -569,9 +757,9 @@
                 "Lado": "Indiferente",
                 "Puntos": 36.0,
                 "Lunes": false,
-                "Martes": true,
-                "Miércoles": false,
-                "Jueves": true,
+                "Martes": false,
+                "Miércoles": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
@@ -580,9 +768,9 @@
                 "Lado": "Indiferente",
                 "Puntos": 36.0,
                 "Lunes": false,
-                "Martes": true,
-                "Miércoles": false,
-                "Jueves": true,
+                "Martes": false,
+                "Miércoles": true,
+                "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
             }
