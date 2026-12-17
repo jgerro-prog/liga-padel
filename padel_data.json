@@ -273,7 +273,12 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [],
+            "suplentes": [
+                "Jaime",
+                "Pancho Valenz",
+                "Felipe",
+                "Jorge"
+            ],
             "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1 ⭐ (Estelar - Top Ranking)",
@@ -281,34 +286,21 @@
                 "Gabriel",
                 "Osvaldo",
                 "Nico",
-                "Jaime"
+                "Manuel"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Gabriel",
-                        "Jaime"
-                    ],
-                    "pareja_2": [
-                        "Osvaldo",
-                        "Nico"
-                    ],
-                    "prob_1": 49.6,
-                    "prob_2": 50.4,
-                    "desequilibrio": 0.004317239755059765
-                },
-                {
-                    "pareja_1": [
-                        "Gabriel",
                         "Nico"
                     ],
                     "pareja_2": [
                         "Osvaldo",
-                        "Jaime"
+                        "Manuel"
                     ],
-                    "prob_1": 47.8,
-                    "prob_2": 52.2,
-                    "desequilibrio": 0.02157333305114545
+                    "prob_1": 58.9,
+                    "prob_2": 41.1,
+                    "desequilibrio": 0.08891723756895897
                 },
                 {
                     "pareja_1": [
@@ -317,11 +309,24 @@
                     ],
                     "pareja_2": [
                         "Nico",
-                        "Jaime"
+                        "Manuel"
                     ],
-                    "prob_1": 47.7,
-                    "prob_2": 52.3,
-                    "desequilibrio": 0.022865978601864234
+                    "prob_1": 59.2,
+                    "prob_2": 40.8,
+                    "desequilibrio": 0.09225772926443954
+                },
+                {
+                    "pareja_1": [
+                        "Gabriel",
+                        "Manuel"
+                    ],
+                    "pareja_2": [
+                        "Osvaldo",
+                        "Nico"
+                    ],
+                    "prob_1": 37.8,
+                    "prob_2": 62.2,
+                    "desequilibrio": 0.12244729619061145
                 }
             ],
             "opcion_elegida": 0
