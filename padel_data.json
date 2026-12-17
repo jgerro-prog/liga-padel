@@ -161,85 +161,80 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
-                    "Gabriel",
+                    "Jorge",
                     "Osvaldo"
                 ]
             },
             "todos_disp_por_dia": {
                 "Lunes": [],
-                "Martes": [
-                    "Gabriel"
-                ],
+                "Martes": [],
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
                     "Jorge",
-                    "Osvaldo",
-                    "Gabriel"
+                    "Osvaldo"
                 ],
                 "Jueves": [
                     "Jaime",
                     "Manuel",
                     "Pancho Valenz",
                     "Nico",
+                    "Gabriel",
                     "Felipe",
                     "Jorge",
-                    "Osvaldo",
-                    "Gabriel"
+                    "Osvaldo"
                 ],
                 "Viernes": []
             },
-            "suplentes": [
-                "Jorge"
-            ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Osvaldo, Jorge tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "suplentes": [],
+            "nota_empate": "",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
                 "Felipe Estibill",
                 "Pablo Estibill",
-                "Gabriel",
+                "Jorge",
                 "Osvaldo"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Felipe Estibill",
-                        "Osvaldo"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Gabriel"
-                    ],
-                    "prob_1": 51.4,
-                    "prob_2": 48.6,
-                    "desequilibrio": 0.01352438766194286
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Gabriel"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Osvaldo"
-                    ],
-                    "prob_1": 48.6,
-                    "prob_2": 51.4,
-                    "desequilibrio": 0.013524387661942916
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
                         "Pablo Estibill"
                     ],
                     "pareja_2": [
-                        "Gabriel",
+                        "Jorge",
                         "Osvaldo"
                     ],
-                    "prob_1": 43.8,
-                    "prob_2": 56.2,
-                    "desequilibrio": 0.062134776433868
+                    "prob_1": 46.9,
+                    "prob_2": 53.1,
+                    "desequilibrio": 0.030829871093066286
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Jorge"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 44.9,
+                    "prob_2": 55.1,
+                    "desequilibrio": 0.05055547984967562
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Jorge"
+                    ],
+                    "prob_1": 55.1,
+                    "prob_2": 44.9,
+                    "desequilibrio": 0.05055547984967568
                 }
             ],
             "opcion_elegida": 0
@@ -259,25 +254,22 @@
             },
             "todos_disp_por_dia": {
                 "Lunes": [],
-                "Martes": [
-                    "Gabriel"
-                ],
+                "Martes": [],
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
                     "Jorge",
-                    "Osvaldo",
-                    "Gabriel"
+                    "Osvaldo"
                 ],
                 "Jueves": [
                     "Jaime",
                     "Manuel",
                     "Pancho Valenz",
                     "Nico",
+                    "Gabriel",
                     "Felipe",
                     "Jorge",
-                    "Osvaldo",
-                    "Gabriel"
+                    "Osvaldo"
                 ],
                 "Viernes": []
             },
@@ -349,25 +341,22 @@
             },
             "todos_disp_por_dia": {
                 "Lunes": [],
-                "Martes": [
-                    "Gabriel"
-                ],
+                "Martes": [],
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
                     "Jorge",
-                    "Osvaldo",
-                    "Gabriel"
+                    "Osvaldo"
                 ],
                 "Jueves": [
                     "Jaime",
                     "Manuel",
                     "Pancho Valenz",
                     "Nico",
+                    "Gabriel",
                     "Felipe",
                     "Jorge",
-                    "Osvaldo",
-                    "Gabriel"
+                    "Osvaldo"
                 ],
                 "Viernes": []
             },
@@ -725,18 +714,18 @@
                 "Miércoles": true,
                 "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 1
+                "Máx Partidos": 2
             },
             {
                 "Jugador": "Gabriel",
                 "Lado": "Drive",
                 "Puntos": 173.5,
                 "Lunes": false,
-                "Martes": true,
-                "Miércoles": true,
+                "Martes": false,
+                "Miércoles": false,
                 "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 2
+                "Máx Partidos": 1
             },
             {
                 "Jugador": "Osvaldo",
