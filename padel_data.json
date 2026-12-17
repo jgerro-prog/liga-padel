@@ -365,42 +365,47 @@
                 ],
                 "Viernes": []
             },
-            "suplentes": [],
+            "suplentes": [
+                "Manuel",
+                "Gabriel",
+                "Felipe",
+                "Osvaldo"
+            ],
             "nota_empate": "",
             "cancha": 2,
             "titulo_cancha": "Cancha 2 🔥 (Retadores)",
             "jugadores": [
                 "Jorge",
                 "Pancho Valenz",
-                "Felipe",
-                "Manuel"
+                "Jaime",
+                "Nico"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Jorge",
-                        "Manuel"
+                        "Nico"
                     ],
                     "pareja_2": [
                         "Pancho Valenz",
-                        "Felipe"
+                        "Jaime"
                     ],
-                    "prob_1": 47.6,
-                    "prob_2": 52.4,
-                    "desequilibrio": 0.024445461120661316
+                    "prob_1": 50.5,
+                    "prob_2": 49.5,
+                    "desequilibrio": 0.005108682891037608
                 },
                 {
                     "pareja_1": [
                         "Jorge",
-                        "Felipe"
+                        "Jaime"
                     ],
                     "pareja_2": [
                         "Pancho Valenz",
-                        "Manuel"
+                        "Nico"
                     ],
-                    "prob_1": 54.0,
-                    "prob_2": 46.0,
-                    "desequilibrio": 0.040494176895285006
+                    "prob_1": 52.1,
+                    "prob_2": 47.9,
+                    "desequilibrio": 0.021214212819868683
                 },
                 {
                     "pareja_1": [
@@ -408,12 +413,12 @@
                         "Pancho Valenz"
                     ],
                     "pareja_2": [
-                        "Felipe",
-                        "Manuel"
+                        "Jaime",
+                        "Nico"
                     ],
-                    "prob_1": 55.8,
-                    "prob_2": 44.2,
-                    "desequilibrio": 0.05773765385297702
+                    "prob_1": 37.9,
+                    "prob_2": 62.1,
+                    "desequilibrio": 0.12149986505122834
                 }
             ],
             "opcion_elegida": 0
