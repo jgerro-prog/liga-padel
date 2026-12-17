@@ -276,7 +276,7 @@
             "suplentes": [
                 "Jaime",
                 "Pancho Valenz",
-                "Felipe",
+                "Nico",
                 "Jorge"
             ],
             "nota_empate": "",
@@ -285,22 +285,35 @@
             "jugadores": [
                 "Gabriel",
                 "Osvaldo",
-                "Nico",
-                "Manuel"
+                "Manuel",
+                "Felipe"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Gabriel",
-                        "Nico"
+                        "Felipe"
                     ],
                     "pareja_2": [
                         "Osvaldo",
                         "Manuel"
                     ],
-                    "prob_1": 58.9,
-                    "prob_2": 41.1,
-                    "desequilibrio": 0.08891723756895897
+                    "prob_1": 51.3,
+                    "prob_2": 48.7,
+                    "desequilibrio": 0.012877237103484429
+                },
+                {
+                    "pareja_1": [
+                        "Gabriel",
+                        "Manuel"
+                    ],
+                    "pareja_2": [
+                        "Osvaldo",
+                        "Felipe"
+                    ],
+                    "prob_1": 44.5,
+                    "prob_2": 55.5,
+                    "desequilibrio": 0.05468266949067946
                 },
                 {
                     "pareja_1": [
@@ -308,25 +321,12 @@
                         "Osvaldo"
                     ],
                     "pareja_2": [
-                        "Nico",
-                        "Manuel"
+                        "Manuel",
+                        "Felipe"
                     ],
-                    "prob_1": 59.2,
-                    "prob_2": 40.8,
-                    "desequilibrio": 0.09225772926443954
-                },
-                {
-                    "pareja_1": [
-                        "Gabriel",
-                        "Manuel"
-                    ],
-                    "pareja_2": [
-                        "Osvaldo",
-                        "Nico"
-                    ],
-                    "prob_1": 37.8,
-                    "prob_2": 62.2,
-                    "desequilibrio": 0.12244729619061145
+                    "prob_1": 65.4,
+                    "prob_2": 34.6,
+                    "desequilibrio": 0.1539340077972694
                 }
             ],
             "opcion_elegida": 0
