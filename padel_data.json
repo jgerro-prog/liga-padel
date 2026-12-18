@@ -216,6 +216,39 @@
                 }
             ],
             "super_tb": false
+        },
+        {
+            "pareja_1": [
+                "Jorge",
+                "Jaime"
+            ],
+            "pareja_2": [
+                "Pancho Valenz",
+                "Nico"
+            ],
+            "sets": [
+                {
+                    "g1": 6,
+                    "g2": 2
+                },
+                {
+                    "g1": 6,
+                    "g2": 4
+                },
+                {
+                    "g1": 6,
+                    "g2": 1
+                },
+                {
+                    "g1": 6,
+                    "g2": 4
+                },
+                {
+                    "g1": 0,
+                    "g2": 0
+                }
+            ],
+            "super_tb": false
         }
     ],
     "cartelera_sugerida": [
