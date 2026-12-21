@@ -5,8 +5,8 @@
             "nombre": "Jorge",
             "lado": "Indiferente",
             "elo": 997.6,
-            "puntos": 123.5,
-            "semanas_jugadas": 5,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -15,8 +15,8 @@
             "nombre": "Gabriel",
             "lado": "Drive",
             "elo": 1001.4,
-            "puntos": 185.5,
-            "semanas_jugadas": 5,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -25,8 +25,8 @@
             "nombre": "Osvaldo",
             "lado": "Indiferente",
             "elo": 1065.2,
-            "puntos": 222.5,
-            "semanas_jugadas": 5,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -35,8 +35,8 @@
             "nombre": "Pancho Valenz",
             "lado": "Indiferente",
             "elo": 928.4,
-            "puntos": 63.5,
-            "semanas_jugadas": 4,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -55,8 +55,8 @@
             "nombre": "Pablo Valenz",
             "lado": "Indiferente",
             "elo": 989.1,
-            "puntos": 78.0,
-            "semanas_jugadas": 3,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -65,8 +65,8 @@
             "nombre": "Pablo Villeg",
             "lado": "Indiferente",
             "elo": 1008.4,
-            "puntos": 145.5,
-            "semanas_jugadas": 4,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -75,8 +75,8 @@
             "nombre": "Felipe",
             "lado": "Indiferente",
             "elo": 958.4,
-            "puntos": 93.0,
-            "semanas_jugadas": 5,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
             "semana_ingreso": 1,
             "calibracion": 0
         },
@@ -85,9 +85,9 @@
             "nombre": "Nico",
             "lado": "Indiferente",
             "elo": 1014.8,
-            "puntos": 112.0,
-            "semanas_jugadas": 4,
-            "semana_ingreso": 2,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 1,
             "calibracion": 0
         },
         {
@@ -95,9 +95,9 @@
             "nombre": "Jaime",
             "lado": "Indiferente",
             "elo": 1064.0,
-            "puntos": 137.5,
-            "semanas_jugadas": 3,
-            "semana_ingreso": 3,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 1,
             "calibracion": 0
         },
         {
@@ -105,9 +105,9 @@
             "nombre": "Manuel",
             "lado": "Indiferente",
             "elo": 874.1,
-            "puntos": 47.5,
-            "semanas_jugadas": 3,
-            "semana_ingreso": 3,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 1,
             "calibracion": 0
         },
         {
@@ -115,9 +115,9 @@
             "nombre": "Felipe Estibill",
             "lado": "Indiferente",
             "elo": 953.1,
-            "puntos": 49.5,
-            "semanas_jugadas": 2,
-            "semana_ingreso": 4,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 1,
             "calibracion": 0
         },
         {
@@ -125,14 +125,14 @@
             "nombre": "Pablo Estibill",
             "lado": "Indiferente",
             "elo": 953.1,
-            "puntos": 49.5,
-            "semanas_jugadas": 2,
-            "semana_ingreso": 4,
+            "puntos": 0.0,
+            "semanas_jugadas": 0,
+            "semana_ingreso": 1,
             "calibracion": 0
         }
     ],
-    "temporada": 2,
-    "semana_actual": 6,
+    "temporada": 3,
+    "semana_actual": 1,
     "castigo_inactividad_elo": 5.0,
     "quimica": {
         "Gabriel|Pablo Villeg": 4.1,
@@ -154,182 +154,7 @@
         "Nico|Pancho Valenz": -3.8
     },
     "partidos_semana": [],
-    "cartelera_sugerida": [
-        {
-            "dia": "Martes",
-            "dias_alternativos": [
-                "Martes"
-            ],
-            "variantes_por_dia": {
-                "Martes": [
-                    "Jorge",
-                    "Osvaldo",
-                    "Pablo Villeg",
-                    "Gabriel"
-                ]
-            },
-            "todos_disp_por_dia": {
-                "Lunes": [],
-                "Martes": [
-                    "Jorge",
-                    "Osvaldo",
-                    "Pablo Villeg",
-                    "Gabriel",
-                    "Felipe"
-                ],
-                "Miércoles": [
-                    "Felipe Estibill",
-                    "Pablo Estibill",
-                    "Pablo Villeg",
-                    "Gabriel",
-                    "Felipe"
-                ],
-                "Jueves": [],
-                "Viernes": []
-            },
-            "suplentes": [
-                "Felipe"
-            ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Gabriel, Felipe tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
-            "cancha": 1,
-            "titulo_cancha": "Cancha 1",
-            "jugadores": [
-                "Jorge",
-                "Osvaldo",
-                "Pablo Villeg",
-                "Gabriel"
-            ],
-            "opciones": [
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Osvaldo"
-                    ],
-                    "pareja_2": [
-                        "Pablo Villeg",
-                        "Gabriel"
-                    ],
-                    "prob_1": 54.3,
-                    "prob_2": 45.7,
-                    "desequilibrio": 0.04320933238118474
-                },
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Pablo Villeg"
-                    ],
-                    "pareja_2": [
-                        "Osvaldo",
-                        "Gabriel"
-                    ],
-                    "prob_1": 45.7,
-                    "prob_2": 54.3,
-                    "desequilibrio": 0.043494991759068236
-                },
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Gabriel"
-                    ],
-                    "pareja_2": [
-                        "Osvaldo",
-                        "Pablo Villeg"
-                    ],
-                    "prob_1": 44.2,
-                    "prob_2": 55.8,
-                    "desequilibrio": 0.05830554839397967
-                }
-            ],
-            "opcion_elegida": 0
-        },
-        {
-            "dia": "Miércoles",
-            "dias_alternativos": [
-                "Miércoles"
-            ],
-            "variantes_por_dia": {
-                "Miércoles": [
-                    "Felipe Estibill",
-                    "Pablo Estibill",
-                    "Felipe",
-                    "Pablo Villeg"
-                ]
-            },
-            "todos_disp_por_dia": {
-                "Lunes": [],
-                "Martes": [
-                    "Jorge",
-                    "Osvaldo",
-                    "Pablo Villeg",
-                    "Gabriel",
-                    "Felipe"
-                ],
-                "Miércoles": [
-                    "Felipe Estibill",
-                    "Pablo Estibill",
-                    "Pablo Villeg",
-                    "Gabriel",
-                    "Felipe"
-                ],
-                "Jueves": [],
-                "Viernes": []
-            },
-            "suplentes": [
-                "Gabriel"
-            ],
-            "nota_empate": "",
-            "cancha": 1,
-            "titulo_cancha": "Cancha 1",
-            "jugadores": [
-                "Felipe Estibill",
-                "Pablo Estibill",
-                "Felipe",
-                "Pablo Villeg"
-            ],
-            "opciones": [
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Pablo Villeg"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Felipe"
-                    ],
-                    "prob_1": 53.6,
-                    "prob_2": 46.4,
-                    "desequilibrio": 0.03591592694510226
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Felipe"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Pablo Villeg"
-                    ],
-                    "prob_1": 46.4,
-                    "prob_2": 53.6,
-                    "desequilibrio": 0.03591592694510232
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Pablo Estibill"
-                    ],
-                    "pareja_2": [
-                        "Felipe",
-                        "Pablo Villeg"
-                    ],
-                    "prob_1": 45.7,
-                    "prob_2": 54.3,
-                    "desequilibrio": 0.042637928542839765
-                }
-            ],
-            "opcion_elegida": 0
-        }
-    ],
+    "cartelera_sugerida": [],
     "historial_partidos": [
         {
             "temporada": 1,
@@ -665,6 +490,144 @@
                 }
             ],
             "mensaje_whatsapp": "🏆🎉 *GRAN FINAL — TEMPORADA 1 LIGA DE PÁDEL* 🎉🏆\n📅 _1 semanas disputadas | 1 partidos jugados_\n\n*👑 PODIO OFICIAL DE LA TEMPORADA:*\n🥇 *CAMPEÓN:* *Jorge* — 37.0 pts (100.0% asist.)\n🥈 *SUBCAMPEÓN:* *Osvaldo* — 37.0 pts (100.0% asist.)\n🥉 *3° LUGAR:* *Gabriel* — 13.0 pts (100.0% asist.)\n\n*📊 TABLA OFICIAL COMPLETA (Asistencia ≥ 50%):*\n4. Pablo V — 13.0 pts (100.0% asist.)\n\n🤝 *DUPLA DE ORO (Mejor Química):* Jorge y Osvaldo (+4.0 sinergia)\n\n*👻 FUERA DEL RANKING FINAL (Asistencia < 50%):*\n🔸 Felipe — 11.0 pts (0.0% asist.)\n🔸 Pablo Pancho — 0.0 pts (0.0% asist.)\n🔸 Pancho — 0.0 pts (0.0% asist.)\n🔸 Max — 0.0 pts (0.0% asist.)\n\n🔄 *¡Los puntos vuelven a 0 para la Temporada 2, pero el nivel oculto se mantiene!*\n🍻 _Ya saben quiénes se ponen con las cervezas..._ 🎾🔥"
+        },
+        {
+            "temporada": 2,
+            "semanas_jugadas": 5,
+            "podio": [
+                {
+                    "nombre": "Osvaldo",
+                    "puntos": 222.5
+                },
+                {
+                    "nombre": "Gabriel",
+                    "puntos": 185.5
+                },
+                {
+                    "nombre": "Pablo Villeg",
+                    "puntos": 145.5
+                }
+            ],
+            "tabla_final": [
+                {
+                    "Jugador": "Osvaldo",
+                    "Puntos Finales": 222.5,
+                    "Puntos Temporada": 222.5,
+                    "Asistencia": "5/5 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1065.2,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Gabriel",
+                    "Puntos Finales": 185.5,
+                    "Puntos Temporada": 185.5,
+                    "Asistencia": "5/5 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1001.4,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Pablo Villeg",
+                    "Puntos Finales": 145.5,
+                    "Puntos Temporada": 145.5,
+                    "Asistencia": "4/5 (80.0%)",
+                    "% Asistencia": "80.0%",
+                    "Elo al Cierre": 1008.4,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Jaime",
+                    "Puntos Finales": 137.5,
+                    "Puntos Temporada": 137.5,
+                    "Asistencia": "3/3 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1064.0,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Jorge",
+                    "Puntos Finales": 123.5,
+                    "Puntos Temporada": 123.5,
+                    "Asistencia": "5/5 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 997.6,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Nico",
+                    "Puntos Finales": 112.0,
+                    "Puntos Temporada": 112.0,
+                    "Asistencia": "4/4 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 1014.8,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Felipe",
+                    "Puntos Finales": 93.0,
+                    "Puntos Temporada": 93.0,
+                    "Asistencia": "5/5 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 958.4,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Pablo Valenz",
+                    "Puntos Finales": 78.0,
+                    "Puntos Temporada": 78.0,
+                    "Asistencia": "3/5 (60.0%)",
+                    "% Asistencia": "60.0%",
+                    "Elo al Cierre": 989.1,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Pancho Valenz",
+                    "Puntos Finales": 63.5,
+                    "Puntos Temporada": 63.5,
+                    "Asistencia": "4/5 (80.0%)",
+                    "% Asistencia": "80.0%",
+                    "Elo al Cierre": 928.4,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Felipe Estibill",
+                    "Puntos Finales": 49.5,
+                    "Puntos Temporada": 49.5,
+                    "Asistencia": "2/2 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 953.1,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Pablo Estibill",
+                    "Puntos Finales": 49.5,
+                    "Puntos Temporada": 49.5,
+                    "Asistencia": "2/2 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 953.1,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Manuel",
+                    "Puntos Finales": 47.5,
+                    "Puntos Temporada": 47.5,
+                    "Asistencia": "3/3 (100.0%)",
+                    "% Asistencia": "100.0%",
+                    "Elo al Cierre": 874.1,
+                    "Clasificación": "✅ Oficial"
+                },
+                {
+                    "Jugador": "Max",
+                    "Puntos Finales": 0.0,
+                    "Puntos Temporada": 0.0,
+                    "Asistencia": "0/5 (0.0%)",
+                    "% Asistencia": "0.0%",
+                    "Elo al Cierre": 975.0,
+                    "Clasificación": "⚠️ Sin Asistencia Mínima"
+                }
+            ],
+            "mensaje_whatsapp": "🏆🎉 *GRAN FINAL — TEMPORADA 2 LIGA DE PÁDEL* 🎉🏆\n📅 _5 semanas disputadas | 14 partidos jugados_\n\n*👑 PODIO OFICIAL DE LA TEMPORADA:*\n🥇 *CAMPEÓN:* *Osvaldo* — 222.5 pts (100.0% asist.)\n🥈 *SUBCAMPEÓN:* *Gabriel* — 185.5 pts (100.0% asist.)\n🥉 *3° LUGAR:* *Pablo Villeg* — 145.5 pts (80.0% asist.)\n\n*📊 TABLA OFICIAL COMPLETA (Asistencia ≥ 50%):*\n4. Jaime — 137.5 pts (100.0% asist.)\n5. Jorge — 123.5 pts (100.0% asist.)\n6. Nico — 112.0 pts (100.0% asist.)\n7. Felipe — 93.0 pts (100.0% asist.)\n8. Pablo Valenz — 78.0 pts (60.0% asist.)\n9. Pancho Valenz — 63.5 pts (80.0% asist.)\n10. Felipe Estibill — 49.5 pts (100.0% asist.)\n11. Pablo Estibill — 49.5 pts (100.0% asist.)\n12. Manuel — 47.5 pts (100.0% asist.)\n\n🤝 *DUPLA DE ORO (Mejor Química):* Jorge y Osvaldo (+7.7 sinergia)\n\n*👻 FUERA DEL RANKING FINAL (Asistencia < 50%):*\n🔸 Max — 0.0 pts (0.0% asist.)\n\n🔄 *¡Los puntos vuelven a 0 para la Temporada 3, pero el nivel oculto se mantiene!*\n🍻 _Ya saben quiénes se ponen con las cervezas..._ 🎾🔥"
         }
     ],
     "borrador_semana": {
@@ -672,44 +635,44 @@
             {
                 "Jugador": "Jorge",
                 "Lado": "Indiferente",
-                "Puntos": 123.5,
+                "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Gabriel",
                 "Lado": "Drive",
-                "Puntos": 185.5,
+                "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
-                "Miércoles": true,
-                "Jueves": false,
+                "Miércoles": false,
+                "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 2
+                "Máx Partidos": 1
             },
             {
                 "Jugador": "Osvaldo",
                 "Lado": "Indiferente",
-                "Puntos": 222.5,
+                "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 2
+                "Máx Partidos": 1
             },
             {
                 "Jugador": "Pancho Valenz",
                 "Lado": "Indiferente",
-                "Puntos": 63.5,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
+                "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
@@ -718,97 +681,97 @@
                 "Lado": "Drive",
                 "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
+                "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Pablo Valenz",
                 "Lado": "Indiferente",
-                "Puntos": 78.0,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
+                "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Pablo Villeg",
                 "Lado": "Indiferente",
-                "Puntos": 145.5,
+                "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
-                "Miércoles": true,
-                "Jueves": false,
+                "Miércoles": false,
+                "Jueves": true,
                 "Viernes": false,
-                "Máx Partidos": 2
+                "Máx Partidos": 1
             },
             {
                 "Jugador": "Felipe",
                 "Lado": "Indiferente",
-                "Puntos": 93.0,
+                "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
-                "Miércoles": true,
-                "Jueves": false,
+                "Miércoles": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Nico",
                 "Lado": "Indiferente",
-                "Puntos": 112.0,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
+                "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Jaime",
                 "Lado": "Indiferente",
-                "Puntos": 137.5,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
+                "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Manuel",
                 "Lado": "Indiferente",
-                "Puntos": 47.5,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
+                "Martes": true,
                 "Miércoles": false,
-                "Jueves": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Felipe Estibill",
                 "Lado": "Indiferente",
-                "Puntos": 49.5,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
-                "Miércoles": true,
-                "Jueves": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             },
             {
                 "Jugador": "Pablo Estibill",
                 "Lado": "Indiferente",
-                "Puntos": 49.5,
+                "Puntos": 0.0,
                 "Lunes": false,
-                "Martes": false,
-                "Miércoles": true,
-                "Jueves": false,
+                "Martes": true,
+                "Miércoles": false,
+                "Jueves": true,
                 "Viernes": false,
                 "Máx Partidos": 1
             }
