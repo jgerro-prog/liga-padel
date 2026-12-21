@@ -163,82 +163,81 @@
             "variantes_por_dia": {
                 "Martes": [
                     "Jorge",
+                    "Felipe",
                     "Gabriel",
-                    "Osvaldo",
-                    "Pablo Villeg"
+                    "Osvaldo"
                 ]
             },
             "todos_disp_por_dia": {
                 "Lunes": [],
                 "Martes": [
                     "Jorge",
+                    "Felipe",
                     "Gabriel",
                     "Osvaldo",
-                    "Pablo Villeg",
-                    "Felipe"
+                    "Pablo Villeg"
                 ],
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
                     "Gabriel",
                     "Osvaldo",
-                    "Pablo Villeg",
-                    "Felipe"
+                    "Pablo Villeg"
                 ],
                 "Jueves": [],
                 "Viernes": []
             },
             "suplentes": [
-                "Felipe"
+                "Pablo Villeg"
             ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Gabriel, Osvaldo, Pablo Villeg, Felipe tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Gabriel, Osvaldo, Pablo Villeg tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
                 "Jorge",
+                "Felipe",
                 "Gabriel",
-                "Osvaldo",
-                "Pablo Villeg"
+                "Osvaldo"
             ],
             "opciones": [
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Osvaldo"
-                    ],
-                    "pareja_2": [
-                        "Gabriel",
-                        "Pablo Villeg"
-                    ],
-                    "prob_1": 54.3,
-                    "prob_2": 45.7,
-                    "desequilibrio": 0.04320933238118474
-                },
-                {
-                    "pareja_1": [
-                        "Jorge",
-                        "Pablo Villeg"
-                    ],
-                    "pareja_2": [
-                        "Gabriel",
-                        "Osvaldo"
-                    ],
-                    "prob_1": 45.7,
-                    "prob_2": 54.3,
-                    "desequilibrio": 0.043494991759068236
-                },
                 {
                     "pareja_1": [
                         "Jorge",
                         "Gabriel"
                     ],
                     "pareja_2": [
-                        "Osvaldo",
-                        "Pablo Villeg"
+                        "Felipe",
+                        "Osvaldo"
                     ],
-                    "prob_1": 44.2,
-                    "prob_2": 55.8,
-                    "desequilibrio": 0.05830554839397967
+                    "prob_1": 47.7,
+                    "prob_2": 52.3,
+                    "desequilibrio": 0.022865978601864234
+                },
+                {
+                    "pareja_1": [
+                        "Jorge",
+                        "Felipe"
+                    ],
+                    "pareja_2": [
+                        "Gabriel",
+                        "Osvaldo"
+                    ],
+                    "prob_1": 41.1,
+                    "prob_2": 58.9,
+                    "desequilibrio": 0.088847555610862
+                },
+                {
+                    "pareja_1": [
+                        "Jorge",
+                        "Osvaldo"
+                    ],
+                    "pareja_2": [
+                        "Felipe",
+                        "Gabriel"
+                    ],
+                    "prob_1": 59.5,
+                    "prob_2": 40.5,
+                    "desequilibrio": 0.09524303965157199
                 }
             ],
             "opcion_elegida": 0
@@ -252,7 +251,7 @@
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
-                    "Felipe",
+                    "Pablo Villeg",
                     "Gabriel"
                 ]
             },
@@ -260,74 +259,72 @@
                 "Lunes": [],
                 "Martes": [
                     "Jorge",
+                    "Felipe",
                     "Gabriel",
                     "Osvaldo",
-                    "Pablo Villeg",
-                    "Felipe"
+                    "Pablo Villeg"
                 ],
                 "Miércoles": [
                     "Felipe Estibill",
                     "Pablo Estibill",
                     "Gabriel",
                     "Osvaldo",
-                    "Pablo Villeg",
-                    "Felipe"
+                    "Pablo Villeg"
                 ],
                 "Jueves": [],
                 "Viernes": []
             },
             "suplentes": [
-                "Osvaldo",
-                "Pablo Villeg"
+                "Osvaldo"
             ],
-            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Felipe, Gabriel, Osvaldo, Pablo Villeg tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
+            "nota_empate": "⚖️ **Empate de prioridad en el corte:** Pablo Villeg, Gabriel, Osvaldo tienen la misma disponibilidad y asistencia. Puedes rotar o ceder el puesto manualmente abajo.",
             "cancha": 1,
             "titulo_cancha": "Cancha 1",
             "jugadores": [
                 "Felipe Estibill",
                 "Pablo Estibill",
-                "Felipe",
+                "Pablo Villeg",
                 "Gabriel"
             ],
             "opciones": [
                 {
                     "pareja_1": [
                         "Felipe Estibill",
+                        "Pablo Villeg"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Gabriel"
+                    ],
+                    "prob_1": 50.5,
+                    "prob_2": 49.5,
+                    "desequilibrio": 0.0050367345133783825
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
+                        "Gabriel"
+                    ],
+                    "pareja_2": [
+                        "Pablo Estibill",
+                        "Pablo Villeg"
+                    ],
+                    "prob_1": 49.5,
+                    "prob_2": 50.5,
+                    "desequilibrio": 0.005036734513378438
+                },
+                {
+                    "pareja_1": [
+                        "Felipe Estibill",
                         "Pablo Estibill"
                     ],
                     "pareja_2": [
-                        "Felipe",
+                        "Pablo Villeg",
                         "Gabriel"
                     ],
-                    "prob_1": 47.4,
-                    "prob_2": 52.6,
-                    "desequilibrio": 0.026455000376733984
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Felipe"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Gabriel"
-                    ],
-                    "prob_1": 46.9,
-                    "prob_2": 53.1,
-                    "desequilibrio": 0.030901552670248522
-                },
-                {
-                    "pareja_1": [
-                        "Felipe Estibill",
-                        "Gabriel"
-                    ],
-                    "pareja_2": [
-                        "Pablo Estibill",
-                        "Felipe"
-                    ],
-                    "prob_1": 53.1,
-                    "prob_2": 46.9,
-                    "desequilibrio": 0.030901552670248522
+                    "prob_1": 42.1,
+                    "prob_2": 57.9,
+                    "desequilibrio": 0.07891778892148021
                 }
             ],
             "opcion_elegida": 0
@@ -893,7 +890,7 @@
                 "Puntos": 0.0,
                 "Lunes": false,
                 "Martes": true,
-                "Miércoles": true,
+                "Miércoles": false,
                 "Jueves": false,
                 "Viernes": false,
                 "Máx Partidos": 1
